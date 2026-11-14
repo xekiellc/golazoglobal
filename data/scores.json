@@ -4,9 +4,9 @@
       "league": "BSA",
       "homeTeam": "Mirassol",
       "awayTeam": "Mineiro",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "IN_PLAY",
       "utcDate": "2026-11-14T21:30:00Z"
     },
     {
@@ -19,5 +19,5 @@
       "utcDate": "2026-11-14T23:30:00Z"
     }
   ],
-  "generatedAt": "2026-11-14T12:53:31.873Z"
+  "generatedAt": "2026-11-14T21:55:22.115Z"
 }

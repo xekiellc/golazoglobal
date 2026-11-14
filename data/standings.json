@@ -2126,14 +2126,14 @@
       {
         "position": 7,
         "team": "Mineiro",
-        "played": 34,
+        "played": 35,
         "won": 14,
-        "drawn": 8,
+        "drawn": 9,
         "lost": 12,
         "goalsFor": 44,
         "goalsAgainst": 40,
         "goalDifference": 4,
-        "points": 50,
+        "points": 51,
         "form": ""
       },
       {
@@ -2217,14 +2217,14 @@
       {
         "position": 14,
         "team": "Mirassol",
-        "played": 34,
+        "played": 35,
         "won": 10,
-        "drawn": 10,
+        "drawn": 11,
         "lost": 14,
         "goalsFor": 39,
         "goalsAgainst": 48,
         "goalDifference": -9,
-        "points": 40,
+        "points": 41,
         "form": ""
       },
       {
@@ -2307,5 +2307,5 @@
       }
     ]
   },
-  "generatedAt": "2026-11-14T12:54:35.474Z"
+  "generatedAt": "2026-11-14T21:56:23.960Z"
 }

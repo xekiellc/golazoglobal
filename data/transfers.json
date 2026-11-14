@@ -1,16 +1,46 @@
 {
   "transfers": [
     {
-      "player": "Liverpool midfielder open to leaving the",
+      "player": "Making the Case for Keeping Greg Schiano",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "English Premier League Index - Opta Stats",
-      "url": "https://eplindex.com/152399/liverpool-midfielder-open-to-leaving-the-club-after-recent-struggles.html",
-      "publishedAt": "2026-11-13T12:50:00Z"
+      "source": "On The Banks",
+      "url": "https://www.onthebanks.com/rutgers-football/58196/making-the-case-for-keeping-greg-schiano-at-rutgers",
+      "publishedAt": "2026-11-13T21:47:32Z"
+    },
+    {
+      "player": "University of Arkansas president provide",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "Swtimes.com",
+      "url": "https://www.swtimes.com/story/sports/college/sec/2026/11/13/arkansas-president-athletics-review-jay-silveria-football/92762204007/",
+      "publishedAt": "2026-11-13T21:47:28Z"
+    },
+    {
+      "player": "Former Georgia quarterback Carson Beck i",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "USA Today",
+      "url": "https://ugawire.usatoday.com/story/sports/college/bulldogs/football/2026/11/13/georgia-quarterback-carson-beck-nfl-start-arizona-cardinals/92733921007/",
+      "publishedAt": "2026-11-13T21:45:23Z"
+    },
+    {
+      "player": "Harrison Moore says only the Gators can ",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "USA Today",
+      "url": "https://gatorswire.usatoday.com/story/sports/college/gators/football/2026/11/13/florida-football-harrison-moore-week-11-quotes-kentucky-game/92763511007/",
+      "publishedAt": "2026-11-13T21:22:43Z"
     }
   ],
-  "generatedAt": "2026-11-14T12:52:06.567Z",
+  "generatedAt": "2026-11-14T21:53:58.493Z",
   "note": "Transfers derived from news headlines at launch."
 }
