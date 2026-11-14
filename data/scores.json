@@ -1,4 +1,23 @@
 {
-  "matches": [],
-  "generatedAt": "2026-11-13T23:10:30.314Z"
+  "matches": [
+    {
+      "league": "BSA",
+      "homeTeam": "Mirassol",
+      "awayTeam": "Mineiro",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-14T21:30:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Chapecoense",
+      "awayTeam": "Vasco da Gama",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-14T23:30:00Z"
+    }
+  ],
+  "generatedAt": "2026-11-14T12:53:31.873Z"
 }
