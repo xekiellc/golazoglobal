@@ -2177,6 +2177,19 @@
       },
       {
         "position": 11,
+        "team": "Vasco da Gama",
+        "played": 34,
+        "won": 12,
+        "drawn": 8,
+        "lost": 14,
+        "goalsFor": 45,
+        "goalsAgainst": 50,
+        "goalDifference": -5,
+        "points": 44,
+        "form": ""
+      },
+      {
+        "position": 12,
         "team": "Botafogo",
         "played": 34,
         "won": 11,
@@ -2189,7 +2202,7 @@
         "form": ""
       },
       {
-        "position": 12,
+        "position": 13,
         "team": "Coritiba",
         "played": 34,
         "won": 11,
@@ -2199,19 +2212,6 @@
         "goalsAgainst": 51,
         "goalDifference": -11,
         "points": 42,
-        "form": ""
-      },
-      {
-        "position": 13,
-        "team": "Vasco da Gama",
-        "played": 33,
-        "won": 11,
-        "drawn": 8,
-        "lost": 14,
-        "goalsFor": 43,
-        "goalsAgainst": 50,
-        "goalDifference": -7,
-        "points": 41,
         "form": ""
       },
       {
@@ -2295,17 +2295,17 @@
       {
         "position": 20,
         "team": "Chapecoense",
-        "played": 33,
+        "played": 34,
         "won": 4,
         "drawn": 9,
-        "lost": 20,
+        "lost": 21,
         "goalsFor": 33,
-        "goalsAgainst": 68,
-        "goalDifference": -35,
+        "goalsAgainst": 70,
+        "goalDifference": -37,
         "points": 21,
         "form": ""
       }
     ]
   },
-  "generatedAt": "2026-11-14T21:56:23.960Z"
+  "generatedAt": "2026-11-15T02:21:39.125Z"
 }

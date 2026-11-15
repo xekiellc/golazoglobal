@@ -6,18 +6,18 @@
       "awayTeam": "Mineiro",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-14T21:30:00Z"
     },
     {
       "league": "BSA",
       "homeTeam": "Chapecoense",
       "awayTeam": "Vasco da Gama",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FINISHED",
       "utcDate": "2026-11-14T23:30:00Z"
     }
   ],
-  "generatedAt": "2026-11-14T21:55:22.115Z"
+  "generatedAt": "2026-11-15T02:20:36.703Z"
 }
