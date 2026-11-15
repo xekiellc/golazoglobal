@@ -1,46 +1,36 @@
 {
   "transfers": [
     {
-      "player": "Three keys to a Mississippi State win ov",
+      "player": "Kansas State Wildcats Alter Travel Plans",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Northeast Mississippi Daily Journal",
-      "url": "https://www.djournal.com/sports/college/mississippi-state/three-keys-to-a-mississippi-state-win-over-auburn/article_c63e3da0-3b2a-4cd3-bd5c-fc86bb68b9bc.html",
-      "publishedAt": "2026-11-14T02:05:00Z"
+      "source": "Roundtable.io",
+      "url": "https://roundtable.io/sports/ncaa/kansas-state/news/kansas-state-wildcats-alter-travel-plans-for-trip-to-face-tcu",
+      "publishedAt": "2026-11-14T13:06:02Z"
     },
     {
-      "player": "RIATH AL",
+      "player": "Michigan Football legend goes off on Kyl",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/sport/football/article-16290879/mauricio-pochettino-manchester-united-transfers.html",
-      "publishedAt": "2026-11-14T02:00:53Z"
+      "source": "Maize n Brew",
+      "url": "https://www.maizenbrew.com/football/128076/michigan-football-taylor-lewan-kyle-whittingham-devin-gardner-jake-butt-joel-klatt-oregon-ducks",
+      "publishedAt": "2026-11-14T13:00:00Z"
     },
     {
-      "player": "Alabama Receives Alarming ‘Flip Watch’ I",
+      "player": "Arsenal target admits he knows about rum",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Heavy.com",
-      "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-receives-alarming-flip-watch-involving-prized-4-star-commit/",
-      "publishedAt": "2026-11-14T01:33:51Z"
-    },
-    {
-      "player": "Tennessee football RB Daune Morris, out ",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Knoxville News Sentinel",
-      "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/11/13/tennessee-injury-report-daune-morris-broken-leg-texas-am/92618850007/",
-      "publishedAt": "2026-11-14T01:16:09Z"
+      "source": "Just Arsenal News",
+      "url": "https://www.justarsenal.com/arsenal-target-admits-he-knows-about-rumours-linking-him-to-the-emirates/425752",
+      "publishedAt": "2026-11-14T13:00:00Z"
     }
   ],
-  "generatedAt": "2026-11-15T02:19:11.907Z",
+  "generatedAt": "2026-11-15T13:18:55.362Z",
   "note": "Transfers derived from news headlines at launch."
 }
