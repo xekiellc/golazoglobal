@@ -1,36 +1,56 @@
 {
   "transfers": [
     {
-      "player": "Kansas State Wildcats Alter Travel Plans",
+      "player": "Our 4 takeaways after Kansas State footb",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Roundtable.io",
-      "url": "https://roundtable.io/sports/ncaa/kansas-state/news/kansas-state-wildcats-alter-travel-plans-for-trip-to-face-tcu",
-      "publishedAt": "2026-11-14T13:06:02Z"
+      "source": "The Topeka Capital-Journal",
+      "url": "https://www.cjonline.com/story/sports/college/cat-zone/2026/11/14/kansas-state-football-tcu-takeaways-score-analysis-big-12-faa/91479491007/",
+      "publishedAt": "2026-11-14T22:06:20Z"
     },
     {
-      "player": "Michigan Football legend goes off on Kyl",
+      "player": "UNC",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Maize n Brew",
-      "url": "https://www.maizenbrew.com/football/128076/michigan-football-taylor-lewan-kyle-whittingham-devin-gardner-jake-butt-joel-klatt-oregon-ducks",
-      "publishedAt": "2026-11-14T13:00:00Z"
+      "source": "USA Today",
+      "url": "https://tarheelswire.usatoday.com/story/sports/college/tarheels/football/2026/11/14/unc-football-louisville-cardinals-november-14-live-updates--live/92779268007/",
+      "publishedAt": "2026-11-14T22:00:59Z"
     },
     {
-      "player": "Arsenal target admits he knows about rum",
+      "player": "JJ Buchanan injury update",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Just Arsenal News",
-      "url": "https://www.justarsenal.com/arsenal-target-admits-he-knows-about-rumours-linking-him-to-the-emirates/425752",
-      "publishedAt": "2026-11-14T13:00:00Z"
+      "source": "Detroit Free Press",
+      "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/11/14/jj-buchanan-injury-update-michigan-football-oregon-game/92039155007/",
+      "publishedAt": "2026-11-14T21:58:28Z"
+    },
+    {
+      "player": "Arsenal target Nusa could cost £66m",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6e9kgn532gxo",
+      "publishedAt": "2026-11-14T21:48:45Z"
+    },
+    {
+      "player": "Indiana makes QB decision for USC clash",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "ClutchPoints",
+      "url": "https://clutchpoints.com/ncaa-football/indiana-football-news-hoosiers-qb-decision-usc-clash",
+      "publishedAt": "2026-11-14T21:32:31Z"
     }
   ],
-  "generatedAt": "2026-11-15T13:18:55.362Z",
+  "generatedAt": "2026-11-15T22:23:55.367Z",
   "note": "Transfers derived from news headlines at launch."
 }
