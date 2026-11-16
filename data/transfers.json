@@ -1,26 +1,46 @@
 {
   "transfers": [
     {
-      "player": "How to watch Texas Tech vs Oklahoma Stat",
+      "player": "Arch Manning on Texas eliminating LSU fr",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "The Big Lead",
-      "url": "https://www.thebiglead.com/how-to-watch-texas-tech-vs-oklahoma-state-live-stream-ncaa-college-football-tv-channel/",
-      "publishedAt": "2026-11-15T01:30:00Z"
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/arch-manning-texas-eliminates-lsu-college-football-playoff/",
+      "publishedAt": "2026-11-15T14:32:06Z"
     },
     {
-      "player": "Who is South Carolina QB vs Arkansas? Cu",
+      "player": "Ohio State’s Legend Bey Makes Noise in 2",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Greenville News",
-      "url": "https://www.greenvilleonline.com/story/sports/college/usc/2026/11/14/cutter-woods-south-carolina-arkansas-lanorris-sellers-injury/92075212007/",
-      "publishedAt": "2026-11-15T00:53:03Z"
+      "source": "Heavy.com",
+      "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-legend-bey-makes-noise-2-ways-transfer-rumors/",
+      "publishedAt": "2026-11-15T14:30:43Z"
+    },
+    {
+      "player": "No. 2 Michigan 8, Penn State 3",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "Black Shoe Diaries",
+      "url": "https://www.blackshoediaries.com/penn-state-hockey/92538/penn-state-nittany-lions-hockey-michigan-big-ten-jayden-perron-justin-poirier-mac-gadowsky",
+      "publishedAt": "2026-11-15T14:13:49Z"
+    },
+    {
+      "player": "Lane Kiffin created LSU's championship e",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/lane-kiffin-lsu-expectations-struggling-2026-season/",
+      "publishedAt": "2026-11-15T14:08:04Z"
     }
   ],
-  "generatedAt": "2026-11-16T02:31:10.767Z",
+  "generatedAt": "2026-11-16T14:32:51.994Z",
   "note": "Transfers derived from news headlines at launch."
 }
