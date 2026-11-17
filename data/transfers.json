@@ -1,56 +1,26 @@
 {
   "transfers": [
     {
-      "player": "'He's won the lottery'",
+      "player": "Vote for Nashville area preseason boys T",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16294737/Hes-won-lottery-Inside-Russell-Brands-HMP-Littlehey-prison-sources-reveal-safety-reasons-unusual-transfer-remarked-nice-seeing-new-cell.html",
-      "publishedAt": "2026-11-16T01:00:53Z"
+      "source": "Tennessean",
+      "url": "https://www.tennessean.com/story/sports/high-school/boys-basketball/2026/11/16/vote-nashville-area-preseason-boys-tssaa-high-school-basketball-player-of-the-year/92761590007/",
+      "publishedAt": "2026-11-16T15:01:24Z"
     },
     {
-      "player": "What We Know About Clemson Football's Po",
+      "player": "It’s Time LSU Moves On",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/clemson/football/what-we-know-about-clemson-football-s-potential-front-office-changes-after-2026",
-      "publishedAt": "2026-11-16T00:40:46Z"
-    },
-    {
-      "player": "Georgia’s Kirby Smart Reveals Key to Ret",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Heavy.com",
-      "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-kirby-smart-players-nil/",
-      "publishedAt": "2026-11-16T00:32:40Z"
-    },
-    {
-      "player": "Why It's Time for Wisconsin Football to ",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/wisconsin/football/why-it-s-time-for-wisconsin-football-to-move-on-from-luke-fickell",
-      "publishedAt": "2026-11-16T00:30:00Z"
-    },
-    {
-      "player": "Milestone",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "The Florida Times-Union",
-      "url": "https://www.jacksonville.com/story/sports/college/football/2026/11/15/edward-waters-university-selected-first-ncaa-division-ii-football-playoff/92801728007/",
-      "publishedAt": "2026-11-16T00:05:10Z"
+      "source": "Yahoo Entertainment",
+      "url": "https://sports.yahoo.com/articles/time-lsu-moves-end-sam-150017641.html",
+      "publishedAt": "2026-11-16T15:00:17Z"
     }
   ],
-  "generatedAt": "2026-11-17T01:27:21.256Z",
+  "generatedAt": "2026-11-17T15:23:05.268Z",
   "note": "Transfers derived from news headlines at launch."
 }
