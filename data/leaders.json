@@ -843,10 +843,10 @@
           "penalties": 1
         },
         {
-          "name": "Kieffer Moore",
-          "team": "Wrexham",
+          "name": "Jimmy Morgan",
+          "team": "West Brom",
           "goals": 5,
-          "assists": 2,
+          "assists": 4,
           "penalties": 0
         }
       ],
@@ -857,6 +857,13 @@
           "goals": 7,
           "assists": 7,
           "penalties": 1
+        },
+        {
+          "name": "Jimmy Morgan",
+          "team": "West Brom",
+          "goals": 5,
+          "assists": 4,
+          "penalties": 0
         },
         {
           "name": "Jack Moylan",
@@ -878,13 +885,6 @@
           "goals": 6,
           "assists": 3,
           "penalties": 3
-        },
-        {
-          "name": "Kieffer Moore",
-          "team": "Wrexham",
-          "goals": 5,
-          "assists": 2,
-          "penalties": 0
         }
       ]
     },
@@ -1000,5 +1000,5 @@
       ]
     }
   },
-  "generatedAt": "2026-11-18T00:27:12.163Z"
+  "generatedAt": "2026-11-18T15:01:47.814Z"
 }

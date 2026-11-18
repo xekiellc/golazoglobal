@@ -1,66 +1,36 @@
 {
   "transfers": [
     {
-      "player": "School Suspends Women’s College Basketba",
+      "player": "Man United offered chance to sign Weston",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "The Daily Caller",
-      "url": "https://dailycaller.com/2026/11/16/iowa-state-suspends-bill-fennelly-inappropriate-contact/",
-      "publishedAt": "2026-11-17T00:12:25Z"
+      "source": "The Peoples Person",
+      "url": "https://thepeoplesperson.com/2026/11/17/man-united-offered-weston-mckennie-amid-juventus-stance-322654/",
+      "publishedAt": "2026-11-17T14:30:00Z"
     },
     {
-      "player": "3 notes from Curt Cignetti’s press confe",
+      "player": "Russell Brand’s Prison Rule",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Crimsonquarry.com",
-      "url": "https://www.crimsonquarry.com/indiana-football/32256/curt-cignetti-press-conference-usc-washington-takeaways",
-      "publishedAt": "2026-11-17T00:10:00Z"
+      "source": "The Hollywood Gossip",
+      "url": "https://www.thehollywoodgossip.com/russell-brand-may-extend-sentence-through-rule-breaking-prison/",
+      "publishedAt": "2026-11-17T14:26:18Z"
     },
     {
-      "player": "Monday Musings",
+      "player": "Texas K Gianni Spetic’s incredible seaso",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Stateoftheu.com",
-      "url": "https://www.stateoftheu.com/miami-hurricanes-football/90311/monday-musings-adaptation-is-key-miami-hurricanes-need-more-from-a-key-transfer",
-      "publishedAt": "2026-11-17T00:02:54Z"
-    },
-    {
-      "player": "Cowboys Insider",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/oklahomastate/news/cowboys-insider-eric-morris-sees-no-moral-victories-but-still-touts-progress",
-      "publishedAt": "2026-11-17T00:00:03Z"
-    },
-    {
-      "player": "Kyle Whittingham clarifies $50 million O",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "USA Today",
-      "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/11/16/michigan-football-whittingham-responds-to-dan-lannings-nil-remarks/92818293007/",
-      "publishedAt": "2026-11-16T23:55:26Z"
-    },
-    {
-      "player": "Ejuke keen on Sevilla stay",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "The Punch",
-      "url": "https://punchng.com/ejuke-keen-on-sevilla-stay/",
-      "publishedAt": "2026-11-16T23:51:42Z"
+      "source": "Burnt Orange Nation",
+      "url": "https://www.burntorangenation.com/texas-longhorns-football/107319/gianni-spetic-accuracy-recruitment-texas-lsu",
+      "publishedAt": "2026-11-17T14:22:23Z"
     }
   ],
-  "generatedAt": "2026-11-18T00:23:24.567Z",
+  "generatedAt": "2026-11-18T14:57:44.328Z",
   "note": "Transfers derived from news headlines at launch."
 }
