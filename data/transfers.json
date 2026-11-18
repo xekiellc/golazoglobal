@@ -1,26 +1,66 @@
 {
   "transfers": [
     {
-      "player": "Vote for Nashville area preseason boys T",
+      "player": "School Suspends Women’s College Basketba",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Tennessean",
-      "url": "https://www.tennessean.com/story/sports/high-school/boys-basketball/2026/11/16/vote-nashville-area-preseason-boys-tssaa-high-school-basketball-player-of-the-year/92761590007/",
-      "publishedAt": "2026-11-16T15:01:24Z"
+      "source": "The Daily Caller",
+      "url": "https://dailycaller.com/2026/11/16/iowa-state-suspends-bill-fennelly-inappropriate-contact/",
+      "publishedAt": "2026-11-17T00:12:25Z"
     },
     {
-      "player": "It’s Time LSU Moves On",
+      "player": "3 notes from Curt Cignetti’s press confe",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Yahoo Entertainment",
-      "url": "https://sports.yahoo.com/articles/time-lsu-moves-end-sam-150017641.html",
-      "publishedAt": "2026-11-16T15:00:17Z"
+      "source": "Crimsonquarry.com",
+      "url": "https://www.crimsonquarry.com/indiana-football/32256/curt-cignetti-press-conference-usc-washington-takeaways",
+      "publishedAt": "2026-11-17T00:10:00Z"
+    },
+    {
+      "player": "Monday Musings",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "Stateoftheu.com",
+      "url": "https://www.stateoftheu.com/miami-hurricanes-football/90311/monday-musings-adaptation-is-key-miami-hurricanes-need-more-from-a-key-transfer",
+      "publishedAt": "2026-11-17T00:02:54Z"
+    },
+    {
+      "player": "Cowboys Insider",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/oklahomastate/news/cowboys-insider-eric-morris-sees-no-moral-victories-but-still-touts-progress",
+      "publishedAt": "2026-11-17T00:00:03Z"
+    },
+    {
+      "player": "Kyle Whittingham clarifies $50 million O",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "USA Today",
+      "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/11/16/michigan-football-whittingham-responds-to-dan-lannings-nil-remarks/92818293007/",
+      "publishedAt": "2026-11-16T23:55:26Z"
+    },
+    {
+      "player": "Ejuke keen on Sevilla stay",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "The Punch",
+      "url": "https://punchng.com/ejuke-keen-on-sevilla-stay/",
+      "publishedAt": "2026-11-16T23:51:42Z"
     }
   ],
-  "generatedAt": "2026-11-17T15:23:05.268Z",
+  "generatedAt": "2026-11-18T00:23:24.567Z",
   "note": "Transfers derived from news headlines at launch."
 }

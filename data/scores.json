@@ -1,4 +1,41 @@
 {
-  "matches": [],
-  "generatedAt": "2026-11-17T15:24:28.270Z"
+  "matches": [
+    {
+      "league": "BSA",
+      "homeTeam": "Coritiba",
+      "awayTeam": "Santos",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-18T22:30:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Clube do Remo",
+      "awayTeam": "Chapecoense",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-18T23:00:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Cruzeiro",
+      "awayTeam": "Palmeiras",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-18T23:30:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Flamengo",
+      "awayTeam": "Paranaense",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-18T23:30:00Z"
+    }
+  ],
+  "generatedAt": "2026-11-18T00:24:48.602Z"
 }
