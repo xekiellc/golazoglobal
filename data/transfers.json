@@ -1,36 +1,26 @@
 {
   "transfers": [
     {
-      "player": "Man United offered chance to sign Weston",
+      "player": "Kyle Whittingham addresses job security ",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "The Peoples Person",
-      "url": "https://thepeoplesperson.com/2026/11/17/man-united-offered-weston-mckennie-amid-juventus-stance-322654/",
-      "publishedAt": "2026-11-17T14:30:00Z"
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/kyle-whittingham-addresses-job-security-questions-michigan-makes-more-headlines-ucla-comments",
+      "publishedAt": "2026-11-17T23:45:18Z"
     },
     {
-      "player": "Russell Brand’s Prison Rule",
+      "player": "Why everybody has an Arch Manning opinio",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "The Hollywood Gossip",
-      "url": "https://www.thehollywoodgossip.com/russell-brand-may-extend-sentence-through-rule-breaking-prison/",
-      "publishedAt": "2026-11-17T14:26:18Z"
-    },
-    {
-      "player": "Texas K Gianni Spetic’s incredible seaso",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Burnt Orange Nation",
-      "url": "https://www.burntorangenation.com/texas-longhorns-football/107319/gianni-spetic-accuracy-recruitment-texas-lsu",
-      "publishedAt": "2026-11-17T14:22:23Z"
+      "source": "San Antonio Express-News",
+      "url": "https://www.expressnews.com/sports/spurs/article/everybody-arch-manning-opinion-better-worse-22534219.php",
+      "publishedAt": "2026-11-17T23:20:11Z"
     }
   ],
-  "generatedAt": "2026-11-18T14:57:44.328Z",
+  "generatedAt": "2026-11-18T23:48:25.109Z",
   "note": "Transfers derived from news headlines at launch."
 }

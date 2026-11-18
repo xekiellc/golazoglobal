@@ -2048,40 +2048,40 @@
       {
         "position": 1,
         "team": "Flamengo",
-        "played": 34,
+        "played": 35,
         "won": 23,
-        "drawn": 7,
+        "drawn": 8,
         "lost": 4,
-        "goalsFor": 71,
-        "goalsAgainst": 29,
+        "goalsFor": 72,
+        "goalsAgainst": 30,
         "goalDifference": 42,
-        "points": 76,
+        "points": 77,
         "form": ""
       },
       {
         "position": 2,
         "team": "Palmeiras",
-        "played": 34,
+        "played": 35,
         "won": 21,
-        "drawn": 10,
+        "drawn": 11,
         "lost": 3,
         "goalsFor": 62,
         "goalsAgainst": 23,
         "goalDifference": 39,
-        "points": 73,
+        "points": 74,
         "form": ""
       },
       {
         "position": 3,
         "team": "Cruzeiro",
-        "played": 34,
+        "played": 35,
         "won": 18,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 10,
         "goalsFor": 55,
         "goalsAgainst": 48,
         "goalDifference": 7,
-        "points": 60,
+        "points": 61,
         "form": ""
       },
       {
@@ -2100,14 +2100,14 @@
       {
         "position": 5,
         "team": "Paranaense",
-        "played": 34,
+        "played": 35,
         "won": 15,
-        "drawn": 9,
+        "drawn": 10,
         "lost": 10,
-        "goalsFor": 51,
-        "goalsAgainst": 43,
+        "goalsFor": 52,
+        "goalsAgainst": 44,
         "goalDifference": 8,
-        "points": 54,
+        "points": 55,
         "form": ""
       },
       {
@@ -2138,6 +2138,19 @@
       },
       {
         "position": 8,
+        "team": "Santos",
+        "played": 35,
+        "won": 12,
+        "drawn": 12,
+        "lost": 11,
+        "goalsFor": 50,
+        "goalsAgainst": 49,
+        "goalDifference": 1,
+        "points": 48,
+        "form": ""
+      },
+      {
+        "position": 9,
         "team": "Bragantino",
         "played": 34,
         "won": 13,
@@ -2146,19 +2159,6 @@
         "goalsFor": 44,
         "goalsAgainst": 39,
         "goalDifference": 5,
-        "points": 47,
-        "form": ""
-      },
-      {
-        "position": 9,
-        "team": "Santos",
-        "played": 34,
-        "won": 12,
-        "drawn": 11,
-        "lost": 11,
-        "goalsFor": 50,
-        "goalsAgainst": 49,
-        "goalDifference": 1,
         "points": 47,
         "form": ""
       },
@@ -2190,6 +2190,19 @@
       },
       {
         "position": 12,
+        "team": "Coritiba",
+        "played": 35,
+        "won": 11,
+        "drawn": 10,
+        "lost": 14,
+        "goalsFor": 40,
+        "goalsAgainst": 51,
+        "goalDifference": -11,
+        "points": 43,
+        "form": ""
+      },
+      {
+        "position": 13,
         "team": "Botafogo",
         "played": 34,
         "won": 11,
@@ -2198,19 +2211,6 @@
         "goalsFor": 46,
         "goalsAgainst": 53,
         "goalDifference": -7,
-        "points": 42,
-        "form": ""
-      },
-      {
-        "position": 13,
-        "team": "Coritiba",
-        "played": 34,
-        "won": 11,
-        "drawn": 9,
-        "lost": 14,
-        "goalsFor": 40,
-        "goalsAgainst": 51,
-        "goalDifference": -11,
         "points": 42,
         "form": ""
       },
@@ -2282,30 +2282,30 @@
       {
         "position": 19,
         "team": "Clube do Remo",
-        "played": 34,
-        "won": 6,
+        "played": 35,
+        "won": 7,
         "drawn": 11,
         "lost": 17,
-        "goalsFor": 37,
+        "goalsFor": 39,
         "goalsAgainst": 57,
-        "goalDifference": -20,
-        "points": 29,
+        "goalDifference": -18,
+        "points": 32,
         "form": ""
       },
       {
         "position": 20,
         "team": "Chapecoense",
-        "played": 34,
+        "played": 35,
         "won": 4,
         "drawn": 9,
-        "lost": 21,
+        "lost": 22,
         "goalsFor": 33,
-        "goalsAgainst": 70,
-        "goalDifference": -37,
+        "goalsAgainst": 72,
+        "goalDifference": -39,
         "points": 21,
         "form": ""
       }
     ]
   },
-  "generatedAt": "2026-11-18T15:00:09.092Z"
+  "generatedAt": "2026-11-18T23:50:50.283Z"
 }
