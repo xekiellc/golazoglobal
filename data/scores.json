@@ -5,8 +5,8 @@
       "homeTeam": "Coritiba",
       "awayTeam": "Santos",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "IN_PLAY",
+      "awayScore": 1,
+      "status": "FINISHED",
       "utcDate": "2026-11-18T22:30:00Z"
     },
     {
@@ -15,27 +15,63 @@
       "awayTeam": "Chapecoense",
       "homeScore": 2,
       "awayScore": 0,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-18T23:00:00Z"
     },
     {
       "league": "BSA",
       "homeTeam": "Cruzeiro",
       "awayTeam": "Palmeiras",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "IN_PLAY",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FINISHED",
       "utcDate": "2026-11-18T23:30:00Z"
     },
     {
       "league": "BSA",
       "homeTeam": "Flamengo",
       "awayTeam": "Paranaense",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-18T23:30:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Corinthians",
+      "awayTeam": "Botafogo",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-11-19T00:30:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Grêmio",
+      "awayTeam": "Bahia",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-11-19T00:30:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Vasco da Gama",
+      "awayTeam": "Internacional",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-19T22:30:00Z"
+    },
+    {
+      "league": "BSA",
+      "homeTeam": "Vitória",
+      "awayTeam": "Bragantino",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-11-19T22:30:00Z"
     }
   ],
-  "generatedAt": "2026-11-18T23:49:48.082Z"
+  "generatedAt": "2026-11-19T15:06:35.404Z"
 }

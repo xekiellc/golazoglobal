@@ -907,7 +907,7 @@
         {
           "name": "Gabriel Barbosa",
           "team": "Santos",
-          "goals": 15,
+          "goals": 16,
           "assists": 4,
           "penalties": 2
         },
@@ -986,7 +986,7 @@
         {
           "name": "Gabriel Barbosa",
           "team": "Santos",
-          "goals": 15,
+          "goals": 16,
           "assists": 4,
           "penalties": 2
         },
@@ -1000,5 +1000,5 @@
       ]
     }
   },
-  "generatedAt": "2026-11-18T23:52:17.659Z"
+  "generatedAt": "2026-11-19T15:08:53.256Z"
 }

@@ -1,26 +1,46 @@
 {
   "transfers": [
     {
-      "player": "Kyle Whittingham addresses job security ",
+      "player": "Trev Alberts is the right AD hire for Mi",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/outkick-sports/kyle-whittingham-addresses-job-security-questions-michigan-makes-more-headlines-ucla-comments",
-      "publishedAt": "2026-11-17T23:45:18Z"
+      "source": "Maize n Brew",
+      "url": "https://www.maizenbrew.com/football/128627/michigan-ad-trev-alberts-kyle-whittingham-texas-am-nebraska-scott-frost",
+      "publishedAt": "2026-11-18T15:00:00Z"
     },
     {
-      "player": "Why everybody has an Arch Manning opinio",
+      "player": "Michigan Faces Transfer Portal QB Proble",
       "from": "—",
       "to": "—",
       "fee": "",
       "status": "Rumour",
-      "source": "San Antonio Express-News",
-      "url": "https://www.expressnews.com/sports/spurs/article/everybody-arch-manning-opinion-better-worse-22534219.php",
-      "publishedAt": "2026-11-17T23:20:11Z"
+      "source": "Heavy.com",
+      "url": "https://heavy.com/sports/college-football/michigan-wolverines/michigan-transfer-portal-qb-problem/",
+      "publishedAt": "2026-11-18T14:44:47Z"
+    },
+    {
+      "player": "The Path to the CFP Opens Up For Ohio St",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "Yahoo Entertainment",
+      "url": "https://sports.yahoo.com/articles/path-cfp-opens-ohio-state-140054148.html",
+      "publishedAt": "2026-11-18T14:00:54Z"
+    },
+    {
+      "player": "Real Madrid sets asking price for player",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "Just Arsenal News",
+      "url": "https://www.justarsenal.com/real-madrid-sets-asking-price-for-player-that-arsenal-wants-to-sign/426043",
+      "publishedAt": "2026-11-18T14:00:00Z"
     }
   ],
-  "generatedAt": "2026-11-18T23:48:25.109Z",
+  "generatedAt": "2026-11-19T15:05:12.828Z",
   "note": "Transfers derived from news headlines at launch."
 }
