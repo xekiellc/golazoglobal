@@ -1,46 +1,5 @@
 {
-  "transfers": [
-    {
-      "player": "Trev Alberts is the right AD hire for Mi",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Maize n Brew",
-      "url": "https://www.maizenbrew.com/football/128627/michigan-ad-trev-alberts-kyle-whittingham-texas-am-nebraska-scott-frost",
-      "publishedAt": "2026-11-18T15:00:00Z"
-    },
-    {
-      "player": "Michigan Faces Transfer Portal QB Proble",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Heavy.com",
-      "url": "https://heavy.com/sports/college-football/michigan-wolverines/michigan-transfer-portal-qb-problem/",
-      "publishedAt": "2026-11-18T14:44:47Z"
-    },
-    {
-      "player": "The Path to the CFP Opens Up For Ohio St",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Yahoo Entertainment",
-      "url": "https://sports.yahoo.com/articles/path-cfp-opens-ohio-state-140054148.html",
-      "publishedAt": "2026-11-18T14:00:54Z"
-    },
-    {
-      "player": "Real Madrid sets asking price for player",
-      "from": "—",
-      "to": "—",
-      "fee": "",
-      "status": "Rumour",
-      "source": "Just Arsenal News",
-      "url": "https://www.justarsenal.com/real-madrid-sets-asking-price-for-player-that-arsenal-wants-to-sign/426043",
-      "publishedAt": "2026-11-18T14:00:00Z"
-    }
-  ],
-  "generatedAt": "2026-11-19T15:05:12.828Z",
+  "transfers": [],
+  "generatedAt": "2026-12-03T12:31:51.846Z",
   "note": "Transfers derived from news headlines at launch."
 }
