@@ -1,156 +1,116 @@
 {
   "articles": [
     {
-      "title": "How long will Lamine Yamal be out? Barcelona star to miss rest of 2026 with hamstring injury",
-      "description": "19-year-old Lamine Yamal has enjoyed a ferocious first half of the 2026/27 season with Barcelona, but that white-hot form has been cut short by an injury as the 2026 calendar year comes to a close.",
-      "url": "https://www.sportingnews.com/us/soccer/barcelona/news/how-long-lamine-yamal-be-out-barcelona-star-hamstring-injury/1cb780e83f83b7d79aa8123f",
-      "source": "Sporting News",
-      "publishedAt": "2026-12-03T21:13:46Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Man City expected to lose appeal against Premier League",
-      "description": "Manchester City is expected to lose its appeal against a Premier League Commission ruling that found the club guilty of serious financial rule breaches, government officials told The Times on Thursday...",
-      "url": "https://biztoc.com/x/a4ad34ef8ed1272e",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-03T22:30:51Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Endrick demands Real Madrid exit! AC Milan emerge as frontrunners for Brazil star",
-      "description": "Reports suggest that Endrick has informed Real Madrid of his desire to leave the club during the upcoming winter transfer window. The 20-year-old forward is reportedly frustrated by his lack of regular first-team opportunities under manager Jose Mourinho and …",
-      "url": "https://www.goal.com/en-us/news/endrick-real-madrid-exit-ac-milan-transfer-interest/blt11e2c6e57d5e6de1",
-      "source": "Goal.com",
-      "publishedAt": "2026-12-03T18:40:22Z",
-      "league": "Serie A"
-    },
-    {
-      "title": "Endrick asks to leave Real Madrid - Friday's gossip",
-      "description": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
-      "url": "https://www.bbc.com/sport/football/articles/cwj3kvxxp4k7o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-03T21:46:19Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Bergvall rescues a point for Spurs against Fulham",
-      "description": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected effort.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-03T22:34:40Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Mauricio Pochettino has gone from charismatic to confused in just two weeks at Man United: These are the signs he is already feeling the strain - and relegation awaits if he cannot fix troubled mindset, writes CRAIG HOPE",
-      "description": "It was like a period of possession that goes nowhere, an answer that kept coming back on itself and lacked any sort of conviction. Pochettino looked and sounded like a Man United manager.",
-      "url": "https://www.dailymail.com/sport/football/article-16342291/Mauricio-Pochettino-digging-three-minute-monologue-Man-United-manager-strain.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-03T22:39:57Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "FA land upon Bruno Fernandes charge after Man United captain's confrontation with official",
-      "description": "Manchester United captain Bruno Fernandes was at the center of a post-match altercation with fourth official Bobby Madley after his side's defeat at Newcastle United",
-      "url": "https://www.alloutsoccer.com/news/fa-fernandes-manchester-united-charge-2128160",
-      "source": "Alloutsoccer.com",
-      "publishedAt": "2026-12-03T21:24:28Z",
-      "league": "Champions League"
-    },
-    {
-      "title": "Man Utd drawing up shortlist for director of football to replace Wilcox",
-      "description": "Man Utd in hunt for new director of football; Jason Wilcox left the role earlier this week after a period of increasing pressure at Old Trafford with the club 19th in the Premier League table; United have just eight points from their first 12 games",
-      "url": "https://www.skysports.com/football/news/13619080/man-utd-director-of-football-search-jordi-cruyff-paul-mitchell-and-michael-emenalo-among-names-considered-to-replace-jason-wilcox",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-02T09:50:00Z",
-      "league": "Championship"
-    },
-    {
-      "title": "Manchester United crisis: How much would Premier League relegation cost?",
-      "description": "Man United face Coventry on Saturday in what is seen as a must win in scrap against the financial hazard of relegation.",
-      "url": "https://www.aljazeera.com/sports/2026/12/3/manchester-united-crisis-how-much-would-premier-league-relegation-cost",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-03T20:02:09Z",
-      "league": "Championship"
-    },
-    {
-      "title": "Morocco’s Hakimi named African Player of the Year for second time",
-      "description": "Dec 2 : Paris St Germain defender Achraf Hakimi was named African Player of the Year for the second time in a row on Wednesday at the 2026 CAF Awards in Lagos.Hakimi was honoured after helping PSG to the Champions League and Ligue 1 titles, and Morocco to the…",
-      "url": "https://www.channelnewsasia.com/sport/moroccos-hakimi-named-african-player-year-second-time-6600336",
-      "source": "CNA",
-      "publishedAt": "2026-12-02T21:17:28Z",
-      "league": "Ligue 1"
-    },
-    {
-      "title": "Bundesliga interest in Gravenberch grows as Leipzig inquire about Liverpool star",
-      "description": "As per Sky Germany's latest report, several Bundesliga clubs are monitoring the situation of Liverpool FC's Ryan Gravenberch.Specifically, RB Leipzig has inquired about the Netherlands international, ...",
-      "url": "https://bulinews.com/bundesliga-interest-gravenberch-grows-leipzig-inquire-liverpool-star",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-03T21:06:00Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Werder confirm talks with West Ham over permanent Füllkrug deal",
-      "description": "Werder Bremen managing director Clemens Fritz has confirmed that the Bundesliga club have made their desire to turn Niclas Füllkrug's loan into a permanent deal clear to West Ham United.“We have co...",
-      "url": "https://bulinews.com/werder-confirm-talks-west-ham-over-permanent-fullkrug-deal",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-03T19:04:00Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Liverpool, Real Madrid and Barcelona chase Bayern Munich defender Dayot Upamecano, with €65m release clause payable in 2027",
-      "description": "Liverpool, Real Madrid and FC Barcelona are monitoring the situation of Bayern Munich’s Dayot Upamecano (28), according to reports from Sky Sport Deutschland.Although under contract with the German ...",
-      "url": "https://www.getfootballnewsfrance.com/2026/liverpool-real-madrid-and-barcelona-chase-bayern-munich-defender-dayot-upamecano-with-e65m-release-clause-payable-in-2027/",
-      "source": "Get French Football News",
-      "publishedAt": "2026-12-03T18:26:00Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Domestic leagues raise their voice in soccer's power struggle amid fears of a 'global Super League'",
-      "description": "ROME (AP) — The domestic leagues that are the foundation of professional soccer worldwide are raising their voice amid a power struggle ahead of the FIFA president vote and expected plans to expand the Club World Cup they say would amount to “the creation of …",
-      "url": "https://sports.yahoo.com/soccer/articles/domestic-leagues-raise-voice-soccers-113131390.html",
+      "title": "Bayern wins to go top in Germany and PSG extends winning streak to 10 games in France",
+      "description": "MUNICH (AP) — Bayern Munich returned to the top of the Bundesliga and Paris Saint-Germain extended its lead in Ligue 1 on Friday without the fireworks fans have come to expect from the two free-scoring giants.Roma’s 19-goal striker Donyell Malen missed a pena…",
+      "url": "https://sports.yahoo.com/soccer/articles/bayern-wins-top-germany-psg-223122472.html",
       "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-03T11:31:31Z",
+      "publishedAt": "2026-12-04T22:31:22Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Official: Real Madrid star signs new long-term contract",
+      "description": "La Liga giants Real Madrid have this week secured yet another key contract renewal in the club’s first-team ranks. This comes amid confirmation of Federico Valverde committing his long-term future t...",
+      "url": "https://getfootballnewsspain.com/official-real-madrid-star-signs-new-long-term-contract/",
+      "source": "Getfootballnewsspain.com",
+      "publishedAt": "2026-12-04T19:12:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Serie A | Bologna 1-0 Roma: Gasperini’s unbeaten run comes to an end",
+      "description": "Roma's 13-match unbeaten start to the Serie A season ended at the hands of Bologna, who claimed a 1-0 victory at the Dall'Ara on Friday evening thanks to",
+      "url": "https://football-italia.net/serie-a-bologna-1-0-roma-unbeaten-run-over/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-04T21:38:47Z",
       "league": "Serie A"
     },
     {
-      "title": "Vinicius Junior reaches 130 goals for Real Madrid: How far is he from Cristiano Ronaldo’s record?",
-      "description": "Vinicius Junior reached 130 goals for Real Madrid, tying Michel as the club's 12th-highest scorer, though he remains 320 short of Cristiano Ronaldo's record of 450. \nVinicius Junior added another landmark to his Real Madrid career on Wednesday, scoring in a 4…",
-      "url": "https://worldsoccertalk.com/news/vinicius-junior-reaches-130-goals-for-real-madrid-how-far-is-he-from-cristiano-ronaldos-record/",
-      "source": "Worldsoccertalk.com",
-      "publishedAt": "2026-12-02T21:38:39Z",
+      "title": "Olise returns short-handed Bayern to Bundesliga summit",
+      "description": "Michael Olise's first-half goal helped an injury-ravaged Bayern Munich beat Paderborn 1-0.",
+      "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/05/olise-returns-short-handed-bayern-to-bundesliga-summit",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-04T22:04:43Z",
+      "league": "Bundesliga"
+    },
+    {
+      "title": "Ten-man Paris St Germain win 10th straight league game",
+      "description": "TOULOUSE, France, Dec 4 : Ten-man Paris St Germain beat Toulouse 2-0 away on Friday to claim a 10th successive Ligue 1 victory and extend their lead at the top of the standings to nine points.The European champions demonstrated their domestic dominance with t…",
+      "url": "https://www.channelnewsasia.com/sport/ten-man-paris-st-germain-win-10th-straight-league-game-6606221",
+      "source": "CNA",
+      "publishedAt": "2026-12-04T22:39:28Z",
       "league": "Ligue 1"
     },
     {
-      "title": "MLS announces major playoff changes, eliminates conferences for 2027-28 season",
-      "description": "MLS is eliminating conferences and introducing five divisions, a single table and an overhauled playoff format in the 2027-28 season.",
-      "url": "https://www.usatoday.com/story/sports/soccer/mls/2026/12/03/mls-new-format-playoffs-divisions-single-table-2027/93068588007/",
-      "source": "USA Today",
-      "publishedAt": "2026-12-03T19:01:10Z",
-      "league": "MLS"
+      "title": "Ten-man PSG beat Toulouse for 10th straight Ligue 1 victory",
+      "description": "Paris Saint-Germain secured a 10th successive victory in Ligue 1 as they earned a 2-0 win over Toulouse despite playing a portion of the game with 10 men. Luis Enrique’s side moved nine points clear at the top of the table and kept back-to-back clean sheets i…",
+      "url": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261204-930-99220/",
+      "source": "Dpa-international.com",
+      "publishedAt": "2026-12-04T22:18:46Z",
+      "league": "Ligue 1"
     },
     {
-      "title": "Barcelona will be fine in Champions League without Lamine Yamal, but young star needs more rest",
-      "description": "Yamal will miss at least the next four games, including Bareclona's Champions League tie with Manchester City on Tuesday",
-      "url": "https://www.cbssports.com/soccer/news/barcelona-will-be-fine-in-champions-league-without-lamine-yamal-but-young-star-needs-more-rest/",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-03T21:21:37Z",
+      "title": "Luis Enrique says he has 'already finished' GTA VI as PSG boss addresses player gaming habits",
+      "description": "Luis Enrique has laughed off concerns that the release of Grand Theft Auto VI could be affecting the sleep schedules and performances of his Paris Saint-Germain stars. The Spaniard delivered a witty response when questioned about the potential distractions fa…",
+      "url": "https://www.goal.com/en-us/news/luis-enrique-gta-vi-psg-gaming-habits/blte15ca975412e5758",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-04T13:40:07Z",
+      "league": "Ligue 1"
+    },
+    {
+      "title": "Roma’s Depth Question Comes Into Focus After Costly Defeat to Bologna",
+      "description": "Roma outshot Bologna 21-9 but couldn't find the net, raising questions about its depth and Scudetto credentials.",
+      "url": "https://www.chiesaditotti.com/roma-matchday-coverage/44550/romas-depth-question-comes-into-focus-after-costly-defeat-to-bologna",
+      "source": "Chiesa Di Totti",
+      "publishedAt": "2026-12-04T22:36:13Z",
       "league": "Champions League"
     },
     {
-      "title": "Atlético Madrid board angry with Diego Simeone over Lamine Yamal comments",
-      "description": "The brass at La Liga giants Atlético Madrid have been left less than happy with head coach Diego Simeone on Thursday. This comes owing to the Argentine’s recent comments regarding Barcelona star La...",
-      "url": "https://getfootballnewsspain.com/atletico-madrid-board-angry-with-diego-simeone-over-lamine-yamal-comments/",
-      "source": "Getfootballnewsspain.com",
-      "publishedAt": "2026-12-03T20:40:00Z",
-      "league": "La Liga"
+      "title": "Roma miss chance to go top after defeat at Bologna",
+      "description": "Tommaso Pobega scored the only goal in Roma's 1-0 defeat at Bologna.",
+      "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/05/roma-miss-chance-to-go-top-after-defeat-at-bologna",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-04T22:20:12Z",
+      "league": "Champions League"
     },
     {
-      "title": "'Rino is producing miracles!' - Fabio Capello hails Gennaro Gattuso's flying Lazio start after Maurizio Sarri doubts as legend warns Serie A pace-setters over Juventus and Napoli revival",
-      "description": "Italian coaching legend Fabio Capello has delivered a glowing assessment of Gennaro Gattuso's impact at Lazio, claiming the former midfielder is performing 'miracles' with a squad previously written off. While the Biancocelesti currently lead the way in Serie…",
-      "url": "https://www.goal.com/en-us/news/fabio-capello-hails-gennaro-gattuso-lazio-start-warns-serie-a-rivals/blt7be5520f6d059d08",
+      "title": "Furious Bayern Munich bosses feel Joshua Kimmich's takedown of club's Jamal Musiala treatment was 'rehearsed' in explosive interview - but team-mates are backing him",
+      "description": "Bayern Munich bosses have been angered by Joshua Kimmich's takedown of the club's treatment of Jamal Musiala.",
+      "url": "https://www.dailymail.com/sport/football/article-16346407/Bayern-Munich-Joshua-Kimmich-Jamal-Musiala-interview-angry.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-04T22:06:56Z",
+      "league": "Champions League"
+    },
+    {
+      "title": "Fenerbahce lead race for Man Utd defender Mazraoui despite AC Milan preference",
+      "description": "Fenerbahce have emerged as the frontrunners to sign Manchester United defender Noussair Mazraoui as he prepares for a potential exit from Old Trafford. While the Moroccan international is reportedly keen on a move to Italy, the Turkish giants are moving faste…",
+      "url": "https://www.goal.com/en-us/news/noussair-mazraoui-transfer-fenerbahce-ac-milan-man-utd/bltdf376372bf721ef2",
       "source": "Goal.com",
-      "publishedAt": "2026-12-03T21:28:21Z",
-      "league": "La Liga"
+      "publishedAt": "2026-12-03T19:37:08Z",
+      "league": "Eredivisie"
+    },
+    {
+      "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+      "description": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-04T21:58:19Z",
+      "league": "Championship"
+    },
+    {
+      "title": "'A big blow' - How do West Ham replace Bowen?",
+      "description": "BBC Sport takes a look at the numbers behind Jarrod Bowen's influence on West Ham and assess the options for Scott Parker to replace him during his absence.",
+      "url": "https://www.bbc.com/sport/football/articles/cqx2e5pzyxjdo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-04T10:18:17Z",
+      "league": "Championship"
+    },
+    {
+      "title": "Former Man Utd defender Alex Telles suffers shock Brazil relegation just two years after historic Botafogo double",
+      "description": "Former Manchester United defender Alex Telles has suffered a shock relegation to Brazil's Serie B with Botafogo just two years after winning a historic domestic and continental double. A crushing 4-0 final-day defeat away at Santos condemned the Rio de Janeir…",
+      "url": "https://www.goal.com/en-us/news/former-man-utd-defender-alex-telles-suffers-shock-brazil-relegation-botafogo/blt54df55f3f195b24d",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-03T05:10:15Z",
+      "league": "Brasileirão"
     },
     {
       "title": "Americas Football Round Up: Final Round Madness in Brazil as Botafogo Are Relegated",
@@ -158,8 +118,48 @@
       "url": "https://sports.yahoo.com/soccer/articles/americas-football-round-final-round-050125921.html",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-03T05:01:25Z",
-      "league": "Serie A"
+      "league": "Brasileirão"
+    },
+    {
+      "title": "Wilfried Nancy joins LAFC as head coach in return to MLS",
+      "description": "The former Montreal and Columbus boss is back in MLS after an unsuccessful stint at Celtic",
+      "url": "https://www.cbssports.com/soccer/news/wilfried-nancy-joins-lafc-as-head-coach-in-return-to-mls/",
+      "source": "CBS Sports",
+      "publishedAt": "2026-12-04T22:03:03Z",
+      "league": "MLS"
+    },
+    {
+      "title": "LAFC hires MLS Cup winner Wilfried Nancy as its head coach after playoff exit",
+      "description": "LOS ANGELES (AP) — Los Angeles FC hired Wilfried Nancy to be its head coach on Friday.Nancy has been a successful Major League Soccer coach at Montreal and Columbus, most notably leading the Crew to the 2023 MLS Cup title with a victory over LAFC in the final.",
+      "url": "https://sports.yahoo.com/soccer/articles/lafc-hires-mls-cup-winner-184011021.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-04T18:40:11Z",
+      "league": "MLS"
+    },
+    {
+      "title": "CF Montreal hires Juan Guerra to be new head coach",
+      "description": "CF Montreal announced on Friday that Juan Guerra will be the club's new head coach. The team is coming off the worst season in its history, with Montreal finishing last in the Eastern Conference with six wins, 20 losses and eight draws.",
+      "url": "https://www.cbc.ca/news/canada/montreal/cf-montreal-coach-guerra-9.7448215",
+      "source": "CBC News",
+      "publishedAt": "2026-12-04T16:26:46Z",
+      "league": "MLS"
+    },
+    {
+      "title": "Lionel Messi’s historic third straight MVP case gains support from Chicago Fire coach Gregg Berhalter",
+      "description": "Chicago Fire coach Gregg Berhalter said his view of the best player ever has changed, as Lionel Messi chases a third straight MVP award. \nLionel Messi’s bid for a historic third consecutive MLS MVP award has received a vote of confidence from an opposing coac…",
+      "url": "https://worldsoccertalk.com/news/lionel-messis-historic-third-straight-mvp-case-gains-support-from-chicago-fire-coach-gregg-berhalter/",
+      "source": "Worldsoccertalk.com",
+      "publishedAt": "2026-12-04T15:55:58Z",
+      "league": "MLS"
+    },
+    {
+      "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+      "description": "Plus: PSG eye a January move for Barcelona forward Karim Adeyemi, Bayern prepare a €60m (£50m) -plus bid for Inter striker Francesco Pio Esposito, while Atletico Madrid close in on Fiorentina full-back Dodo and AC Milan battle for Tottenham's Destiny Udogie",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
+      "source": "Sky Sports",
+      "publishedAt": "2026-12-04T23:00:00Z",
+      "league": "Premier League"
     }
   ],
-  "generatedAt": "2026-12-04T23:31:07.930Z"
+  "generatedAt": "2026-12-05T23:31:03.644Z"
 }
