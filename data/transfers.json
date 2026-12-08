@@ -1,5 +1,16 @@
 {
-  "transfers": [],
-  "generatedAt": "2026-12-08T06:32:04.242Z",
+  "transfers": [
+    {
+      "player": "Outgoing DFB chief slams Bayern over Mus",
+      "from": "—",
+      "to": "—",
+      "fee": "",
+      "status": "Rumour",
+      "source": "Bulinews.com",
+      "url": "https://bulinews.com/outgoing-dfb-chief-slams-bayern-over-musiala-treatment-and-reveals-world-cup-incident",
+      "publishedAt": "2026-12-07T10:13:00Z"
+    }
+  ],
+  "generatedAt": "2026-12-08T12:32:09.545Z",
   "note": "Transfers derived from news headlines at launch."
 }
