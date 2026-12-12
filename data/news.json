@@ -1,75 +1,67 @@
 {
   "articles": [
     {
-      "title": "Europa League: Bournemouth suffer 3-2 defeat, Milan thrash Sunderland 3-0",
-      "description": "Europa League: Bournemouth lost 3-2 to Viktoria Plzen while AC Milan thrashed Sunderland 3-0 and Juventus went top with a 5-1 win over Hapoel Beer Sheva.\n\nRead More: https://punchng.com/europa-league-bournemouth-suffer-3-2-defeat-milan-thrash-sunderland-3-0/",
-      "url": "https://punchng.com/europa-league-bournemouth-suffer-3-2-defeat-milan-thrash-sunderland-3-0/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-10T23:24:45Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Europa League: Juventus new leaders, Milan closing on top 8",
-      "description": "Juventus are the new Europa League leaders on 16 points and guaranteed progress to at least the play-offs, while Milan surged into the seeded spots and still have hope for the top eight.",
-      "url": "https://football-italia.net/europa-league-juventus-new-leaders-milan-top/",
-      "source": "Football Italia",
-      "publishedAt": "2026-12-10T22:44:31Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "'I can guarantee you he will stay' - Thomas Frank rules out January sale of Crystal Palace striker Jean-Philippe Mateta after Europa League draw",
-      "description": "Thomas Frank has insisted Jean-Philippe Mateta will not be sold in January, calling the striker's future \"non-negotiable\" after Crystal Palace's 2-2 draw with Jagiellonia Bialystok. The forward came off the bench in the snow in Poland to set up Eddie Nketiah'…",
-      "url": "https://www.goal.com/en-us/news/i-can-guarantee-you-he-will-stay-thomas-frank-rules-out-january-sale-crystal-palace-striker-jean-philippe-mateta-after-europa-league-draw/blt040b1f9b87bf9e56",
+      "title": "'We didn't show the energy!' - Lewis Cook admits 'massively disappointing' Bournemouth fell short as Viktoria Plzen end 100% Europa League run",
+      "description": "Lewis Cook admitted Bournemouth's lack of energy was massively disappointing after Viktoria Plzen ended their 100% Europa League record with a 3-2 win at Vitality Stadium. Despite twice taking the lead on Thursday night, Marco Rose's side surrendered top spot…",
+      "url": "https://www.goal.com/en-us/news/lewis-cook-bournemouth-fell-short-viktoria-plzen-europa-league/blt5529af832a99a22c",
       "source": "Goal.com",
-      "publishedAt": "2026-12-10T22:44:10Z",
+      "publishedAt": "2026-12-11T06:30:06Z",
       "league": "Premier League"
     },
     {
-      "title": "Europa League: Juventus move top, Palace snatch draw",
-      "description": "Juventus thrash Hapoel Beer Sheva 5-1 to top the Europa League standings, while Eddie Nketiah’s header earns Crystal Palace a 2-2 draw at Jagiellonia.\n\nRead More: https://punchng.com/europa-league-juventus-move-top-palace-snatch-draw/",
-      "url": "https://punchng.com/europa-league-juventus-move-top-palace-snatch-draw/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-10T22:20:50Z",
+      "title": "Man United looking to shake another monkey off their backs in huge relegation six-pointer versus Crystal Palace",
+      "description": "Manchester United travel to Selhurst Park to take on Crystal Palace in the Premier League this Sunday evening.The Red Devils have played Palace 70 times in their history.United have come out on top 43...",
+      "url": "https://thepeoplesperson.com/2026/12/11/man-united-seek-first-away-win-since-may-at-crystal-palace-324783/",
+      "source": "The Peoples Person",
+      "publishedAt": "2026-12-11T06:30:00Z",
       "league": "Premier League"
     },
     {
-      "title": "Camarda: ‘My first Milan goal a childhood dream come true, impossible to sleep’",
-      "description": "Francesco Camarda admits scoring his first goal for Milan ‘is a dream I have had since I was a child’ and after finding the net against Sunderland, it will be ‘impossible’ to sleep tonight.",
-      "url": "https://football-italia.net/camarda-my-first-milan-goal-a-childhood-dream/",
-      "source": "Football Italia",
-      "publishedAt": "2026-12-10T22:16:26Z",
+      "title": "'They punished us today!' - Yasin Ayari frustrated after Brighton throw away 2-0 lead against Monaco in Conference League",
+      "description": "Yasin Ayari admitted Brighton were punished for switching off after throwing away a 2-0 lead to draw 2-2 with Monaco in the Conference League on Thursday night. Despite the Swedish midfielder doubling the Seagulls' advantage at the Amex Stadium, a quickfire d…",
+      "url": "https://www.goal.com/en-us/news/yasin-ayari-frustrated-brighton-throw-away-lead-monaco-conference-league/blt47adff2d8f5fba68",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-11T06:10:30Z",
       "league": "Premier League"
     },
     {
-      "title": "Bournemouth made to wait for Europa League last-16 place, Milan cruise",
-      "description": "Bournemouth missed the chance to book a last-16 place in the Europa League losing 3-2 to Viktoria Plzen on Thursday, while AC Milan boosted their knock-out stage hopes by brushing aside sorry Sunderland.Milan made it back-to-back Europa League victories to cl…",
-      "url": "https://sports.yahoo.com/soccer/articles/bournemouth-made-wait-europa-league-221245673.html",
+      "title": "'Something we can't accept!' - Fabian Hurzeler rues Brighton collapse as Edan Diop double rescues dramatic draw for Monaco at the Amex",
+      "description": "Fabian Hurzeler admitted Brighton threw away victory after Edan Diop struck twice in quick succession to rescue a dramatic 2-2 Conference League draw for Monaco at the Amex Stadium. Despite taking command through Ibrahim Osman and Yasin Ayari on Thursday nigh…",
+      "url": "https://www.goal.com/en-us/news/fabian-hurzeler-brighton-collapse-edan-diop-monaco-draw-conference-league/blt6df0a249823c2f4d",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-11T05:50:31Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "'We have a lot of work to do!' - Gutted Luke O'Nien apologises to thousands of travelling Sunderland fans after 3-0 AC Milan thrashing",
+      "description": "Sunderland captain Luke O'Nien apologised to the thousands of travelling supporters after a 3-0 Europa League thrashing at AC Milan on Thursday night. Admitting his side have a lot of work to do, the defender lamented costly first-half errors that ruined one …",
+      "url": "https://www.goal.com/en-us/news/luke-onien-apologises-travelling-sunderland-fans-ac-milan-thrashing/blt85e903ce8d1d9e13",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-11T05:31:04Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "'It's a dream come true!' - AC Milan prodigy Francesco Camarda celebrates first senior goal in 3-0 Europa League win over Sunderland",
+      "description": "AC Milan prodigy Francesco Camarda described scoring his first senior goal as a dream come true after helping his side cruise to a 3-0 Europa League victory over Sunderland on Thursday. The 18-year-old Italian forward sealed a dominant first-half display at t…",
+      "url": "https://www.goal.com/en-us/news/ac-milan-francesco-camarda-first-senior-goal-europa-league-sunderland/bltf11b2aa9d36be182",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-11T05:14:03Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Kompany faces first true test as Bayern enter crisis mode",
+      "description": "Vincent Kompany is facing his first true test since taking over as Bayern Munich manager, with the injury-ravaged German giants reeling from poor results and off-field drama. While the absentee list has required Kompany to find tactical solutions, the ongoing…",
+      "url": "https://sports.yahoo.com/soccer/articles/kompany-faces-first-true-test-044936178.html",
       "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-10T22:12:45Z",
+      "publishedAt": "2026-12-11T04:49:36Z",
       "league": "Premier League"
     },
     {
-      "title": "Plzen stun Bournemouth in thriller",
-      "description": "Junior Kroupi and Amine Adli twice put Bournemouth ahead against Viktoria Plzen in the Europa League; Tobias Paliscak curled in second-half winner for Czech visitors",
-      "url": "https://www.skysports.com/football/news/13622442/bournemouth-2-3-viktoria-plzen-cherries-twice-lead-but-slip-to-defeat-against-czech-visitors-in-europa-league",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-10T22:00:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Brighton slip to Monaco draw after 85 seconds of madness",
-      "description": "Match report as Brighton draw 2-2 with Monaco in the UEFA Conference League; Fabian Hurzeler's side led 2-0 before conceding twice in 85 seconds to lose control of the tie; Brighton drop to fifth in the league phase standings",
-      "url": "https://www.skysports.com/football/news/13622443/brighton-2-2-monaco-edan-diop-scores-two-in-quick-succession-as-seagulls-collapse-in-conference-league",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-10T22:00:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "AC Milan 3-0 Sunderland: Black Cats outclassed in San Siro",
-      "description": "Huge travelling support left disappointed in Milan",
-      "url": "https://www.101greatgoals.com/news/ac-milan-3-0-sunderland-black-cats-outclassed-in-san-siro/",
-      "source": "101 Great Goals",
-      "publishedAt": "2026-12-10T21:57:04Z",
+      "title": "Arteta seeks answers to Arsenal struggles, Man Utd basement battle",
+      "description": "Mikel Arteta is scrambling for answers after Arsenal's winless run stretched to six games, while Manchester United prepare to lock horns with Crystal Palace in a Premier League basement battle.AFP Sport looks at three talking points ahead of the action this w…",
+      "url": "https://sports.yahoo.com/soccer/articles/arteta-seeks-answers-arsenal-struggles-042249867.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-11T04:22:49Z",
       "league": "Premier League"
     },
     {
@@ -78,6 +70,14 @@
       "url": "https://football-italia.net/amorim-milan-feel-more-confident-now-camarda/",
       "source": "Football Italia",
       "publishedAt": "2026-12-10T22:39:06Z",
+      "league": "Serie A"
+    },
+    {
+      "title": "Camarda: ‘My first Milan goal a childhood dream come true, impossible to sleep’",
+      "description": "Francesco Camarda admits scoring his first goal for Milan ‘is a dream I have had since I was a child’ and after finding the net against Sunderland, it will be ‘impossible’ to sleep tonight.",
+      "url": "https://football-italia.net/camarda-my-first-milan-goal-a-childhood-dream/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-10T22:16:26Z",
       "league": "Serie A"
     },
     {
@@ -121,6 +121,22 @@
       "league": "Serie A"
     },
     {
+      "title": "European Roundup: Leverkusen and Freiburg secure knockout spots, Juventus and Monaco top standings",
+      "description": "The sixth matchday of the UEFA Europa League and the UEFA Europa Conference League penultimate round games were played on Thursday. Bundesliga clubs fared better than the Champions League as Bayer Lev...",
+      "url": "https://bulinews.com/european-roundup-leverkusen-and-freiburg-secure-knockout-spots-juventus-and-monaco-top-standings",
+      "source": "Bulinews.com",
+      "publishedAt": "2026-12-11T01:37:00Z",
+      "league": "Bundesliga"
+    },
+    {
+      "title": "Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer",
+      "description": "It’s going to be 3-4 months before Laimer’s back to full fitness…",
+      "url": "https://www.bavarianfootballworks.com/bayern-munich-finances-board/292618/christoph-freund-provides-injury-timeline-for-bayern-munichs-konrad-laimer",
+      "source": "Bavarian Football Works",
+      "publishedAt": "2026-12-11T00:30:00Z",
+      "league": "Bundesliga"
+    },
+    {
       "title": "Leverkusen glide past Beşiktaş with last 16 in sight, Schick hurt",
       "description": "Bayer Leverkusen moved closer to automatic qualification for the Europa League last 16 by beating Beşiktaş 4-0 in Germany on Thursday, but Bundesliga top scorer Patrik Schick went off injured. Afonso Moreira beat former VfB Stuttgart keeper Alexander Nübel at…",
       "url": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261210-930-130185/",
@@ -129,20 +145,12 @@
       "league": "Bundesliga"
     },
     {
-      "title": "Asllani reflects on dream European night after Hoffenheim’s emphatic Anderlecht victory",
-      "description": "The Kosovo international was the standout performer at Lotto Park on Thursday evening, finding the net three times as Christian Ilzer’s side produced an impressive response to a difficult opening pe...",
-      "url": "https://bulinews.com/asllani-reflects-dream-european-night-after-hoffenheim-emphatic-anderlecht-victory",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-10T21:42:00Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Asllani scores hat-trick in Hoffenheim's comfortable win at Anderlecht",
-      "description": "TSG Hoffenheim momentarily climbed to tenth place in the Europa League after their 4-1 victory at Anderlecht on Thursday. Hat-trick hero Fisnik Asllani was the star of the night as he scored more goal...",
-      "url": "https://bulinews.com/asllani-scores-hat-trick-hoffenheim-comfortable-win-anderlecht",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-10T19:36:00Z",
-      "league": "Bundesliga"
+      "title": "Europa League: Juventus move top, Palace snatch draw",
+      "description": "Juventus thrash Hapoel Beer Sheva 5-1 to top the Europa League standings, while Eddie Nketiah’s header earns Crystal Palace a 2-2 draw at Jagiellonia.\n\nRead More: https://punchng.com/europa-league-juventus-move-top-palace-snatch-draw/",
+      "url": "https://punchng.com/europa-league-juventus-move-top-palace-snatch-draw/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-10T22:20:50Z",
+      "league": "Ligue 1"
     },
     {
       "title": "Rennes to appoint Walid Regragui as head coach",
@@ -151,15 +159,7 @@
       "source": "Get French Football News",
       "publishedAt": "2026-12-10T20:08:00Z",
       "league": "Ligue 1"
-    },
-    {
-      "title": "'If any team can do that, this team can!' - David Beckham backs Luis Enrique's PSG to win third straight Champions League as former star hails 'best coach' and incredible unity",
-      "description": "David Beckham believes Paris Saint-Germain are uniquely positioned to make further European history under the guidance of Luis Enrique. The former England captain has tipped the French giants to secure a third consecutive Champions League title, citing a tran…",
-      "url": "https://www.goal.com/en-us/news/david-beckham-backs-luis-enrique-psg-for-third-champions-league-title/bltbd2c662dccad3278",
-      "source": "Goal.com",
-      "publishedAt": "2026-12-10T16:26:05Z",
-      "league": "Ligue 1"
     }
   ],
-  "generatedAt": "2026-12-11T23:30:59.321Z"
+  "generatedAt": "2026-12-12T06:31:45.573Z"
 }
