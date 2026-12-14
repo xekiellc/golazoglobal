@@ -1,165 +1,245 @@
 {
   "articles": [
     {
-      "title": "Chelsea predicted lineup vs. Manchester City: Projected XI, team news",
-      "description": "Who will start for Chelsea against Man City? Here's our projected lineup and the latest team news ahead of Saturday's Premier League match.",
-      "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/12/12/chelsea-lineup-man-city-premier-league/93196552007/",
-      "source": "USA Today",
-      "publishedAt": "2026-12-12T12:30:28Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Report – Milan Consider Nottingham Forest Outcast as Krosche explores January attacking reinforcements",
-      "description": "Milan have identified Arnaud Kalimuendo as a potential January signing, with new sporting director Markus Krosche reportedly keen on reuniting with the Nottingham Forest forward. According to Gazzetta...",
-      "url": "https://cultofcalcio.com/milan-considering-january-move-for-arnaud-kalimuendo/",
-      "source": "Cultofcalcio.com",
-      "publishedAt": "2026-12-12T12:30:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Manchester United ownership said Harry Kane, Declan Rice were ‘too old, too much’",
-      "description": "FC Bayern benefitted from Manchester United’s shortsighted approach.",
-      "url": "https://www.bavarianfootballworks.com/bayern-munich-transfer-rumors-news/293055/manchester-united-ownership-said-harry-kane-declan-rice-were-too-old-too-much",
-      "source": "Bavarian Football Works",
-      "publishedAt": "2026-12-12T12:30:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Toni Kroos opines on Vinicius’ situation at Real Madrid: ‘If you already have Mbappe and Diomande…’",
-      "description": "Speaking on his podcast Einfach mal Luppen (h/t Mundo Deportivo), Toni Kroos reflected on the situation of Vinicius Jr. at Real Madrid, following the team’s 4-2 win over Arsenal earlier this week.Th...",
-      "url": "https://madriduniversal.com/toni-kroos-opines-on-vinicius-situation-at-real-madrid-if-you-already-have-mbappe-and-diomande/",
-      "source": "Madriduniversal.com",
-      "publishedAt": "2026-12-12T12:25:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Pochettino only focused on getting United's next win",
-      "description": "Mauricio Pochettino is targeting a win at fellow basement boys Crystal Palace and January improvements as the Manchester United head coach continues his quest to transform their season.",
-      "url": "https://www.rte.ie/sport/soccer/2026/1212/1602686-pochettino-only-focused-on-getting-uniteds-next-win/",
+      "title": "Manchester City's appeal to begin on Monday",
+      "description": "Manchester City's appeal against a verdict of serious financial misconduct is set to be heard from Monday.",
+      "url": "https://www.rte.ie/sport/soccer/2026/1213/1602751-manchester-citys-appeal-to-begin-on-monday/",
       "source": "RTE",
-      "publishedAt": "2026-12-12T12:16:55Z",
+      "publishedAt": "2026-12-13T12:31:16Z",
       "league": "Premier League"
     },
     {
-      "title": "Newspaper names seven Juventus left-back targets as Roma emerge as rivals for Barça man",
-      "description": "Tuttosport reports that both Juventus and Roma are interested in Barcelona defender Alejandro Balde for the January window, yet the Bianconeri's shopping list",
-      "url": "https://football-italia.net/juventus-7-left-back-targets-roma-barcelona/",
+      "title": "The build up to Sunday's PL games including Arsenal vs. Bournemouth",
+      "description": "FIXTURES: LATER: 2026-12-13T12:48:23ZAnd here is how the Cherries line up...2026-12-13T12:47:59ZHere is how the Gunners line up with five changes from the loss to Real - three coming at the back. 202...",
+      "url": "https://onefootball.com/en/news/the-build-up-to-sundays-pl-games-including-arsenal-vs-bournemouth-43953221",
+      "source": "Onefootball.com",
+      "publishedAt": "2026-12-13T12:28:00Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Arsenal Face Bournemouth Under Pressure: Bukayo Saka Injury Update, Predicted Lineups & How to Watch",
+      "description": "Arsenal have more problems to solve as Bournemouth visit the Emirates. Bukayo Saka remains sidelined, while Mikel Arteta faces pressure to end his team's difficult run. Here's the latest team news and how to watch. The post Arsenal Face Bournemouth Under Pres…",
+      "url": "https://heavy.com/sports/soccer/premier-league/arensal-fc/arsenal-face-bournemouth-under-pressure-bukayo-saka-injury-update-predicted-lineups-how-to-watch/",
+      "source": "Heavy.com",
+      "publishedAt": "2026-12-13T12:16:28Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Enzo Maresca hints at Man City rotation for Bradford Carabao Cup clash after chaotic Chelsea draw",
+      "description": "Manchester City manager Enzo Maresca has suggested he will freshen up his starting line-up for the upcoming Carabao Cup quarter-final against Bradford City. Following a draining six-goal thriller against Chelsea, the Italian coach is looking to balance his sq…",
+      "url": "https://www.goal.com/en-us/news/enzo-maresca-man-city-bradford-carabao-cup-chelsea/blt711617c995d2a1bb",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-13T11:52:16Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Toni Kroos highlights key improvement at Real Madrid under Jose Mourinho: ‘Something they couldn’t do in the past’",
+      "description": "Real Madrid are in great spirits following their 4-2 victory over Arsenal in the UEFA Champions League earlier this week.It was a performance that best demonstrated the progress they had made as a tea...",
+      "url": "https://madriduniversal.com/toni-kroos-highlights-key-improvement-at-real-madrid-under-jose-mourinho-something-they-couldnt-do-in-the-past/",
+      "source": "Madriduniversal.com",
+      "publishedAt": "2026-12-13T11:50:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Joan Laporta talks Champions League ambitions, Hansi Flick, Lionel Messi, Yamal and more",
+      "description": "Barcelona have been playing sublime football under Hansi Flick this season, most recently securing a 6-0 victory over Malaga in La Liga.The desire among everyone involved at the club is for the Catala...",
+      "url": "https://barcauniversal.com/joan-laporta-talks-champions-league-ambitions-hansi-flick-lionel-messi-yamal-and-more/",
+      "source": "Barcauniversal.com",
+      "publishedAt": "2026-12-13T11:10:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Hansi Flick praises beloved Raphinha as the ideal fit for Barcelona's philosophy following six-goal Malaga rout",
+      "description": "Hansi Flick hailed Raphinha as the ultimate embodiment of Barcelona's philosophy following a ruthless 6-0 La Liga victory over Malaga at La Rosaleda. The German coach revealed his long-standing admiration for the Brazilian captain, whose stellar form as a No.…",
+      "url": "https://www.goal.com/en-us/news/hansi-flick-raphinha-barcelona-s-philosophy-malaga/blte9ee7dcea7770ab2",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-13T10:03:47Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Real Madrid vs Osasuna 2026 live stream: Time, TV channels and how to watch La Liga online",
+      "description": "Real Madrid host Osasuna in La Liga. Barcelona keep taking care of business and their current lead in the table seems impossible to overcome, so Los Blancos might start making some rotations during the weekends in order to keep the entire roster as fresh and …",
+      "url": "https://www.managingmadrid.com/116671/real-madrid-osasuna-2026-live-stream-time-tv-channels-and-how-to-watch-la-liga-online",
+      "source": "Managing Madrid",
+      "publishedAt": "2026-12-13T09:57:16Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Real Madrid vs Osasuna, 2026 La Liga: Predicted lineups",
+      "description": "Real Madrid host Osasuna just a few days after their impressive win against Arsenal in the Champions League. It’d seem that Los Blancos will be prioritizing the Champions League over La Liga from this point on, so coach José Mourinho will likely make some rot…",
+      "url": "https://www.managingmadrid.com/116669/real-madrid-vs-osasuna-2026-la-liga-lineups",
+      "source": "Managing Madrid",
+      "publishedAt": "2026-12-13T09:50:25Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Jose Mourinho proving to be much more successful than his first stint at Real Madrid",
+      "description": "Jose Mourinho’s second stint with Real Madrid has started off well, but still requires a lot before being called an outright success.After two trophy-less seasons, Real Madrid are desperate for a ti...",
+      "url": "https://madriduniversal.com/jose-mourinho-proving-to-be-much-more-successful-than-his-first-stint-at-real-madrid/",
+      "source": "Madriduniversal.com",
+      "publishedAt": "2026-12-13T08:59:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "'It is difficult for them' - Hansi Flick hails 'fantastic' attitude of Barcelona bench stars as Gabriel Jesus brace caps 6-0 Malaga rout",
+      "description": "Barcelona manager Hansi Flick has heaped praise on his fringe players following a ruthless 6-0 demolition of Malaga, specifically highlighting the professionalism of Gabriel Jesus. Despite limited starting opportunities, the Brazilian striker came off the ben…",
+      "url": "https://www.goal.com/en-us/news/hansi-flick-barcelona-bench-gabriel-jesus-malaga/blt69af108206ea86c1",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-13T08:17:24Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Flick talks on Gabriel Jesus, Raphinha, Fermin Lopez and more after Malaga 0-6 Barcelona",
+      "description": "FC Barcelona further stamped their dominance in La Liga with a thumping 6-0 win over Malaga this weekend, further extending their lead at the top of the table.It was a dominant display from the Catala...",
+      "url": "https://barcauniversal.com/flick-talks-on-gabriel-jesus-raphinha-fermin-lopez-and-more-after-malaga-0-6-barcelona/",
+      "source": "Barcauniversal.com",
+      "publishedAt": "2026-12-13T07:00:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Serie A official line-ups: Lazio vs. Roma – Derby della Capitale XIs named",
+      "description": "Nuno Tavares and Kenneth Taylor return to the Lazio starting XI for the Derby della Capitale, while Paulo Dybala is preferred to Niccolò Pisilli and joins",
+      "url": "https://football-italia.net/serie-a-official-line-ups-lazio-vs-roma-derby-della-capitale-xis-named/",
       "source": "Football Italia",
-      "publishedAt": "2026-12-12T12:13:50Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Andoni Iraola orders Liverpool to channel Champions League frustration into 'new momentum' against high-flying Leeds United",
-      "description": "Andoni Iraola has called on his Liverpool squad to transform their current biting disappointment into a driving force for their Premier League encounter with Leeds United. The Reds boss believes his side must react immediately to a difficult week that saw the…",
-      "url": "https://www.goal.com/en-us/news/andoni-iraola-liverpool-champions-league-leeds-united/bltda9b49c2cbd9362c",
-      "source": "Goal.com",
-      "publishedAt": "2026-12-12T12:13:11Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Manchester City predicted lineup vs. Chelsea: Projected XI, team news",
-      "description": "Who will start for Manchester City against Chelsea? Here's our projected lineup and the latest injury news ahead of Saturday's match.",
-      "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/12/12/manchester-city-lineup-chelsea-premier-league/93196869007/",
-      "source": "USA Today",
-      "publishedAt": "2026-12-12T12:02:21Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Revealed: Enzo Fernandez Held Positive Contract Talks With Chelsea Before Manchester City Transfer",
-      "description": "Can Enzo Fernandez help fix Manchester City's midfield?Enzo Fernandez held positive talks with Chelsea over a new contract before making a sharp U-turn to join up with Enzo Maresca at Manchester City,...",
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/revealed-enzo-fernandez-held-positive-contract-talks-with-chelsea-before-manchester-city-transfer",
-      "source": "Cityxtra.co.uk",
-      "publishedAt": "2026-12-12T12:01:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "3 Bournemouth players to miss Arsenal clash through injury",
-      "description": "AFC Bournemouth will be missing three players against Arsenal due to injury, but all of their key starters are expected to be available.Photo by Mike Hewitt/Getty ImagesThere have been periods of 2026...",
-      "url": "https://dailycannon.com/2026/12/arsenal-bournemouth-injuries/",
-      "source": "Dailycannon.com",
-      "publishedAt": "2026-12-12T12:01:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "How to watch Liverpool vs Leeds live: Stream, TV, team news, prediction",
-      "description": "Liverpool and Leeds will play for a place in the Premier League's top-four when they meet at Anfield on Saturday (10 am ET), with the Reds struggling a bit of late and the Whites in red-hot form of late.",
-      "url": "https://www.nbcsports.com/soccer/news/how-to-watch-liverpool-vs-leeds-live-stream-tv-team-news-prediction",
-      "source": "NBCSports.com",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Emery on building a dynasty at Aston Villa",
-      "description": "Aston Villa boss Unai Emery sits down with Sky Sports to discuss his renewed commitment to the Midlands club and how he plans to deliver long-term success; <strong>watch Coventry vs Aston Villa live on Sky Sports Premier League on Sunday; kick-off 4.30pm</str…",
-      "url": "https://www.skysports.com/football/news/13622632/unai-emery-discusses-his-new-deal-at-aston-villa-and-the-relentless-demand-for-premier-league-and-european-success",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Ipswich Town make fresh contact to sign €20m Atletico Mineiro centre-back tracked by Real Madrid and Everton",
-      "description": "Ipswich Town have made fresh contact with Atletico Mineiro as they accelerate their pursuit of €20 million-rated teenage centre-back Vitao ahead of rival suitors. The Premier League newcomers are extremely keen to land the 18-year-old Brazilian sensation, who…",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c26b0063-02c3-442f-b974-9edaa4c02009",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-12T11:59:34Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Jose Mourinho talks Jimenez, Vinicius, Camavinga, foreign referees ahead of Real Madrid vs Osasuna",
-      "description": "Following a memorable 4-2 win over Arsenal in the UEFA Champions League, Real Madrid are set to return to domestic action with a match against Osasuna in La Liga. The Merengues are already eight point...",
-      "url": "https://siempremadrid.com/jose-mourinho-talks-jimenez-vinicius-camavinga-foreign-referees-ahead-of-real-madrid-vs-osasuna/",
-      "source": "Siempremadrid.com",
-      "publishedAt": "2026-12-12T11:30:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Premier League and La Liga sides circle for FC Bayern's Dayot Upamecano",
-      "description": "Several clubs in Spain and England are keeping a close eye on Dayot Upamecano's situation, according to journalist Fabrizio Romano.Several clubs are very fond of the Bayern Munich star's profile that ...",
-      "url": "https://bulinews.com/premier-league-and-liga-sides-circle-for-bayern-upamecano",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-12T10:51:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Balde, Bernal start in a 4-3-3: How Barcelona can line up against Malaga",
-      "description": "Barcelona will be aiming to strengthen their lead at the top of the La Liga table to 11 points when they lock horns with Malaga later tonight at Estadio La Rosaleda.The Blaugrana are currently eight p...",
-      "url": "https://barcauniversal.com/balde-bernal-start-in-a-4-3-3-how-barcelona-can-line-up-against-malaga/",
-      "source": "Barcauniversal.com",
-      "publishedAt": "2026-12-12T10:49:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Revealed: Why Luis Enrique has SHOCKINGLY rejected a PSG move for Spain superstar Nico Williams",
-      "description": "Paris Saint-Germain have ruled out a January move for Athletic Club winger Nico Williams despite suffering key attacking injuries. Manager Luis Enrique has reportedly informed Luis Campos that the Spain international does not fit his tactical vision, leaving …",
-      "url": "https://www.goal.com/en-us/news/luis-enrique-blocks-psg-january-transfer-nico-williams-athletic-club/blt0abfc0e15af8eb47",
-      "source": "Goal.com",
-      "publishedAt": "2026-12-12T10:36:20Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Hansi Flick’s Barcelona one match away from breaking 134-year-old European record",
-      "description": "Barcelona have the chance to claim a place in football history, with Hansi Flick’s side one match away from setting a new European record for consecutive league games without a draw.Notably, their 4...",
-      "url": "https://barcauniversal.com/hansi-flicks-barcelona-one-match-away-from-breaking-134-year-old-european-record/",
-      "source": "Barcauniversal.com",
-      "publishedAt": "2026-12-12T08:40:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
-      "description": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
-      "url": "https://www.bbc.com/sport/football/articles/cw33gygd82nyo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-12T08:31:53Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "The strange story of how Lazio top the table under Gattuso despite fan boycotts",
-      "description": "Lazio are causing a sensation in Italy by topping the Serie A table against all expectations under maligned coach Gennaro Gattuso and in a near empty stadium. With insight from Lazio legend Luca Marchegiani, Adam Bate reports from Rome on how this is all happ…",
-      "url": "https://www.skysports.com/football/news/13616407/lazio-top-serie-a-under-gennaro-gattuso-despite-boycotts-and-low-expectations-the-new-leicester-says-luca-marchegiani",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-12T11:00:00Z",
+      "publishedAt": "2026-12-13T10:27:58Z",
       "league": "Serie A"
+    },
+    {
+      "title": "Serie A: Napoli vs. Milan – Probable line-ups and where to watch on TV",
+      "description": "Massimiliano Allegri is expected to recall Giovanni Di Lorenzo and Amir Rrahmani as Napoli host his former club Milan, with Rúben Amorim set to hand Mario",
+      "url": "https://football-italia.net/serie-a-napoli-vs-milan-probable-line-ups-3/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-13T10:10:00Z",
+      "league": "Serie A"
+    },
+    {
+      "title": "Cafu, Verón and Nedvěd pick sides for Lazio vs Roma derby",
+      "description": "Cafu believes Roma and Lazio can both fight for the Scudetto, while Lazio greats Juan Sebastián Verón and Pavel Nedvěd have backed Gennaro Gattuso's side",
+      "url": "https://football-italia.net/cafu-veron-and-nedved-sides-for-lazio-vs-roma/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-13T10:00:00Z",
+      "league": "Serie A"
+    },
+    {
+      "title": "Serie A: Inter vs. Torino – Probable line-ups and where to watch on TV",
+      "description": "Inter are without Yann Bisseck for today's visit of Torino after he was left out of the squad following a car accident, with John Stones expected to lead an",
+      "url": "https://football-italia.net/serie-a-inter-vs-torino-probable-line-ups/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-13T09:45:00Z",
+      "league": "Serie A"
+    },
+    {
+      "title": "Serie A: Lazio vs. Roma – Probable line-ups and where to watch on TV",
+      "description": "Kenneth Taylor and Nuno Tavares are both expected to return for leaders Lazio in today's Derby della Capitale, while Paulo Dybala could partner Matías Soulé",
+      "url": "https://football-italia.net/serie-a-lazio-vs-roma-probable-line-ups-where/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-13T09:21:35Z",
+      "league": "Serie A"
+    },
+    {
+      "title": "Niko Kovac hails Joey Veerman's set-piece masterclass as Borussia Dortmund sink Augsburg to move four points clear of Bayern Munich",
+      "description": "Borussia Dortmund boss Niko Kovac heaped praise on Joey Veerman after the Dutch midfielder orchestrated all four goals from set pieces in a 4-2 Bundesliga win over FC Augsburg. Kovac hailed the former PSV playmaker's wicked deliveries as Dortmund ended their …",
+      "url": "https://www.goal.com/en-us/news/niko-kovac-joey-veerman-set-piece-borussia-dortmund-augsburg-bayern-munich/bltcfb5e386d18d0cd8",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-13T10:56:11Z",
+      "league": "Bundesliga"
+    },
+    {
+      "title": "'Can't explain this!' Niko Kovac hails Dortmund heroes after four-goal set-piece blitz in 4-2 Augsburg thriller",
+      "description": "Borussia Dortmund head coach Niko Kovac has commended his exhausted squad after they survived a second-half scare to beat FC Augsburg 4-2 and stay top of the Bundesliga. Racing into a 4-0 interval lead through four dead-ball deliveries, Kovac admitted you sim…",
+      "url": "https://www.goal.com/en-us/news/niko-kovac-borussia-dortmund-fc-augsburg-set-piece-blitz/blt5468f1073c9c2110",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-13T10:09:42Z",
+      "league": "Bundesliga"
+    },
+    {
+      "title": "Dortmund sink Augsburg to go 4 points clear in Bundesliga",
+      "description": "Joey Veerman set up four goals from set pieces in the first half as Borussia Dortmund cruised to a 4-2 home win over Augsburg.",
+      "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/13/dortmund-sink-augsburg-to-go-4-points-clear-in-bundesliga",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-12T22:18:09Z",
+      "league": "Bundesliga"
+    },
+    {
+      "title": "'We need more Paris teams!' Luis Enrique hails 'magnificent' PSG youngsters as champions make it 11 straight Ligue 1 wins",
+      "description": "Paris Saint-Germain boss Luis Enrique has praised 19-year-old goalscorer Quentin Ndjantou and 21-year-old winger Mika Godts after Saturday's 2-0 Ligue 1 derby win over Paris FC. Extending PSG's winning league run to 11 straight matches, the Spanish coach also…",
+      "url": "https://www.goal.com/en-us/news/luis-enrique-psg-paris-fc-ligue-1-quentin-ndjantou-mika-godts/blt9a84633e6e64e915",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-13T07:16:21Z",
+      "league": "Ligue 1"
+    },
+    {
+      "title": "(Video): PSG beat tough Paris FC in capital derby",
+      "description": "A 2-0 win over Paris FC has put PSG even further ahead at the top of Ligue 1. A rotated team ran out winners in the derby game.If you enjoy PSG Talk coverage and want to see more of it, add us as a pr...",
+      "url": "https://psgtalk.com/2026/12/psg-tough-paris-fc-capital-rebt/",
+      "source": "Psgtalk.com",
+      "publishedAt": "2026-12-12T21:08:00Z",
+      "league": "Ligue 1"
+    },
+    {
+      "title": "PSG claim local bragging rights with Paris derby win",
+      "description": "PSG beat Paris FC 2-0 in the Paris derby, with Vitinha and Quentin Ndjantou scoring, to extend their winning run to 11 and lead Ligue 1 by 11 points.\n\nRead More: https://punchng.com/psg-claim-local-bragging-rights-with-paris-derby-win/",
+      "url": "https://punchng.com/psg-claim-local-bragging-rights-with-paris-derby-win/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-12T19:08:31Z",
+      "league": "Ligue 1"
+    },
+    {
+      "title": "PSG enjoy 2-0 derby win over Paris FC to extend Ligue 1 lead",
+      "description": "PARIS, Dec 12 : Paris St Germain's Vitinha netted a penalty at the second attempt and Quentin Ndjantou added a second goal before the break as the hosts cruised to a 2-0 derby win over third-placed Paris FC on Saturday to extend their lead atop Ligue 1.The vi…",
+      "url": "https://www.channelnewsasia.com/sport/psg-enjoy-2-0-derby-win-over-paris-fc-extend-ligue-1-lead-6712371",
+      "source": "CNA",
+      "publishedAt": "2026-12-12T18:51:37Z",
+      "league": "Ligue 1"
+    },
+    {
+      "title": "PSG player ratings vs Paris FC: Quentin Ndjantou and Vitinha seal derby revenge and an 11th straight Ligue 1 win",
+      "description": "Paris Saint-Germain avenged May's derby defeat by Paris FC and moved provisionally 11 points clear at the top of Ligue 1 with an 11th straight league win.",
+      "url": "https://www.goal.com/en-us/news/psg-player-ratings-vs-paris-fc-quentin-ndjantou-and-vitinha-seal-derby-revenge-and-an-11th-straight-ligue-1-win/bltfb57edd1c1e7f5a9",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-12T18:41:48Z",
+      "league": "Ligue 1"
+    },
+    {
+      "title": "MLS Cup final set: Vancouver Whitecaps to take on New England Revolution in championship",
+      "description": "Vancouver Whitecaps FC will take on the New England Revolution in the MLS Cup final. A first-time champion will be crowned.",
+      "url": "https://www.usatoday.com/story/sports/soccer/2026/12/12/mls-cup-final-vancouver-whitecaps-new-england-revolution/93209673007/",
+      "source": "USA Today",
+      "publishedAt": "2026-12-13T04:31:39Z",
+      "league": "MLS"
+    },
+    {
+      "title": "Vancouver Whitecaps beat St. Louis 2-0 to win Western Conference, advance to MLS Cup final",
+      "description": "The Vancouver Whitecaps are headed back to the MLS Cup final.",
+      "url": "https://www.cbc.ca/sports/soccer/mls-cup-playoffs-vancouver-whitecaps-st-louis-dec-12-9.7459570",
+      "source": "CBC News",
+      "publishedAt": "2026-12-13T04:22:38Z",
+      "league": "MLS"
+    },
+    {
+      "title": "New England Revolution cap historic season with incredible MLS Cup return",
+      "description": "By Ben WrightThe New England Revolution are back in MLS Cup for the first time since 2014.The Revs defeated Charlotte FC, 2-0, in the Eastern Conference Final at Gillette Stadium on Saturday night in ...",
+      "url": "https://www.mlssoccer.com/news/new-england-revolution-cap-historic-season-with-incredible-mls-cup-return",
+      "source": "MLSsoccer.com",
+      "publishedAt": "2026-12-13T04:07:00Z",
+      "league": "MLS"
+    },
+    {
+      "title": "'Right up there with the World Cup!' - Nicolas Otamendi breaks down in emotion after beating Angel Di Maria to lift first River Plate trophy",
+      "description": "Argentina World Cup winner Nicolas Otamendi has declared River Plate's 2026 Clausura triumph \"right up there\" with international glory after defeating close friend Angel Di Maria's Rosario Central on penalties. Having joined his boyhood club after the 2026 Wo…",
+      "url": "https://www.goal.com/en-us/news/nicolas-otamendi-angel-di-maria-river-plate-rosario-central/blta02f965809e76af6",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-13T11:15:50Z",
+      "league": "World Cup"
+    },
+    {
+      "title": "Have Hayes' once-intimidating USA lost their aura?",
+      "description": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+      "url": "https://www.bbc.com/sport/football/articles/cq4gn396924zo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-13T08:42:47Z",
+      "league": "World Cup"
     }
   ],
-  "generatedAt": "2026-12-13T12:31:30.883Z"
+  "generatedAt": "2026-12-14T12:31:45.682Z"
 }
