@@ -1,220 +1,180 @@
 {
   "articles": [
     {
-      "title": "Newcastle United star moves closer to the exit door with mega money offer",
-      "description": "Newcastle United Face Joe Willock Contract Race as Besiktas Prepare Fresh MoveNewcastle United are heading into a significant contract battle over Joe Willock, with fresh concern growing around the mi...",
-      "url": "https://eplindex.com/153453/newcastle-united-star-moves-closer-to-the-exit-door-with-mega-money-offer.html",
-      "source": "English Premier League Index - Opta Stats",
-      "publishedAt": "2026-12-14T18:20:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Juventus star on Jürgen Klopp's brutal wake-up call that 'really hurt' him at Liverpool",
-      "description": "Former Liverpool goalkeeper and current Juventus star, Kamil Grabara, has opened up on being scolded by Jürgen Klopp for demanding more game time during his time at Anfield",
-      "url": "https://www.alloutsoccer.com/news/juventus-grabara-klopp-liverpool-exchange-2135069",
-      "source": "Alloutsoccer.com",
-      "publishedAt": "2026-12-14T18:10:03Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Arsenal steps up plans to sign injured Serie A star",
-      "description": "Kenan Yildiz has been a long standing transfer target for Arsenal, and the Gunners are reportedly preparing to make another attempt to secure his signature in the coming months. The winger has enjoyed impressive form over the last few seasons and established …",
-      "url": "https://www.justarsenal.com/arsenal-steps-up-plans-to-sign-injured-serie-a-star/427751",
-      "source": "Just Arsenal News",
-      "publishedAt": "2026-12-14T18:00:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Manchester City appeal financial breaches verdict",
-      "description": "Manchester City’s appeal against an independent commission’s verdict on serious Premier League financial breaches began in London, with over 100 charges at\n\nRead More: https://punchng.com/manchester-city-appeal-financial-breaches-verdict/",
-      "url": "https://punchng.com/manchester-city-appeal-financial-breaches-verdict/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-14T17:50:14Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "'Your team weren't good enough' - Steven Gerrard hits back at Arne Slot's claim that Liverpool's title win cost him his job",
-      "description": "Steven Gerrard has hit back at Arne Slot after the former Liverpool boss suggested winning the Premier League in his first season ultimately cost him his job. The Reds legend insisted expectations at Anfield never change, described Slot's second-season side a…",
-      "url": "https://www.goal.com/en-us/news/your-team-werent-good-enough-steven-gerrard-hits-back-arne-slot-claim-liverpool-title-win-cost-job/blt04a30cb33a5d3ea1",
-      "source": "Goal.com",
-      "publishedAt": "2026-12-14T17:40:57Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Premier League giants Manchester United earmark Milan midfield ace Ardon Jashari",
-      "description": "Manchester United have earmarked Milan holding midfielder Ardon Jashari as a target for the January transfer window.La Gazzetta dello Sport indicates that after having amassed three assists and one go...",
-      "url": "https://www.getfootballnewsitaly.com/2026/premier-league-giants-manchester-united-earmark-milan-midfield-ace-ardon-jashari/",
-      "source": "Getfootballnewsitaly.com",
-      "publishedAt": "2026-12-14T17:39:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Papers: PSG join race for Arsenal target Nusa",
-      "description": "Plus: Man Utd have still not extended Argentina centre-back Lisandro Martinez's contract; Bayern Munich are considering a move for Kai Havertz to replace Harry Kane and Jamal Musiala; Chelsea, Arsenal and Leeds are monitoring Oxford United's 18-year-old Engli…",
-      "url": "https://www.skysports.com/transfer/news/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-14T17:18:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "USMNT World Cup captain Tim Ream retires at age 39",
-      "description": "Tim Ream has announced his retirement from soccer just months after captaining the U.S. men's national team at a World Cup on home soil.",
-      "url": "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/14/tim-ream-retirement-usmnt-charlotte-age-39/93231206007/",
-      "source": "USA Today",
-      "publishedAt": "2026-12-14T17:14:43Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "José Mourinho rules out another Real Madrid youngster’s winter exit",
-      "description": "Real Madrid head coach José Mourinho has moved to put an end to any and all speculation pointing towards a potential mid-season departure from the club for Thiago Pitarch.This comes amid mounting rum...",
-      "url": "https://getfootballnewsspain.com/jose-mourinho-rules-out-another-real-madrid-youngsters-winter-exit/",
-      "source": "Getfootballnewsspain.com",
-      "publishedAt": "2026-12-14T18:25:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Jorge Mendes insists Lamine deserved to win Ballon d’Or, addresses Man City superstar to Barcelona rumours",
-      "description": "Speaking ahead of Monday’s Golden Boy gala in Turin, superagent Jorge Mendes has claimed that Barcelona superstar Lamine Yamal deserved to win the Ballon d’Or this year.The Portuguese agent also a...",
-      "url": "https://barcauniversal.com/jorge-mendes-insists-lamine-deserved-to-win-ballon-dor-addresses-man-city-superstar-to-barcelona-rumours/",
-      "source": "Barcauniversal.com",
-      "publishedAt": "2026-12-14T18:20:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Three managers, countless memories: Real Madrid end 2026 with 22 wins at the Santiago Bernabeu",
-      "description": "Real Madrid’s final home match of 2026 ended in emphatic fashion, with a 5-0 victory over Osasuna bringing the curtain down on a calendar year that delivered plenty of wins at the Santiago Bernabeu ...",
-      "url": "https://madriduniversal.com/three-managers-countless-memories-real-madrid-end-2026-with-22-wins-at-the-santiago-bernabeu/",
-      "source": "Madriduniversal.com",
-      "publishedAt": "2026-12-14T14:18:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Flick talks Espart, Pedri, Balde, Cubarsi, Gordon ahead of Real Zaragoza vs Barcelona",
-      "description": "Hansi Flick has confirmed that Barcelona will make several changes for their Copa del Rey Round of 32 meeting with Real Zaragoza, while ruling out Xavi Espart’s involvement despite the youngster ret...",
-      "url": "https://barcauniversal.com/flick-talks-espart-pedri-balde-cubarsi-gordon-ahead-of-real-zaragoza-vs-barcelona/",
-      "source": "Barcauniversal.com",
-      "publishedAt": "2026-12-14T12:23:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Tunnel royal rumble! Basque cops forced to separate Getafe boss Jose Bordalas and club chief in explosive Anoeta bust-up",
-      "description": "Basque police officers were forced to intervene in the Anoeta tunnel on Sunday—with one reportedly thrown into the air—after Getafe manager Jose Bordalas clashed furiously with technical secretary Gonzalo Fernandez following a 2-0 defeat to Real Sociedad. Stu…",
-      "url": "https://www.goal.com/en-us/news/jose-bordalas-getafe-gonzalo-fernandez-tunnel-argument-real-sociedad/blt2e758085ac239b7c",
-      "source": "Goal.com",
-      "publishedAt": "2026-12-14T12:08:26Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Italian football chaos with bugged office, Government threats and Marotta denials",
-      "description": "The controversy in Italian football hits new heights with former FIGC President Giovanni Malagò claiming his office was bugged, Inter President Beppe Marotta threatening legal action over reports he was threatened by the Government.",
-      "url": "https://football-italia.net/calcio-chaos-bugged-office-government-marotta/",
-      "source": "Football Italia",
-      "publishedAt": "2026-12-14T18:19:44Z",
-      "league": "Serie A"
-    },
-    {
-      "title": "Galliani: ‘Mancini will remain Italy coach, Ranieri resignation accepted’",
-      "description": "New FIGC President Adriano Galliani insists Roberto Mancini ‘will continue to be the Italy coach,’ but Claudio Ranieri’s resignation as Technical Director ‘will be accepted,’ so the search is on to replace him.",
-      "url": "https://football-italia.net/galliani-mancini-italy-coach-ranieri-resign/",
-      "source": "Football Italia",
-      "publishedAt": "2026-12-14T15:29:28Z",
-      "league": "Serie A"
-    },
-    {
-      "title": "Galliani elected president of crisis-hit Italian Football Federation",
-      "description": "The 82-year-old former AC Milan executive set to grapple with Italy's ⁠⁠World Cup exile, alongside mounting club debts.",
-      "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation",
+      "title": "Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney",
+      "description": "Former Manchester United forward Wayne Rooney brands the current football squad 'an absolute embarrassment'.",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/fernandes-rashford-not-good-enough-to-be-at-man-united-says-rooney",
       "source": "Al Jazeera English",
-      "publishedAt": "2026-12-14T15:18:32Z",
+      "publishedAt": "2026-12-15T17:29:35Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "description": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
+      "url": "https://www.bbc.com/sport/football/articles/c3702l1rr5k0o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-15T17:24:11Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Barcelona defender prioritising Premier League move amid Liverpool interest",
+      "description": "Alejandro Balde is likely to dominate the headlines at Barcelona in the coming weeks, as we near the January transfer window.The Barcelona defender is one of the candidates to leave the club in Januar...",
+      "url": "https://barcauniversal.com/barcelona-defender-prioritising-premier-league-move-amid-liverpool-interest/",
+      "source": "Barcauniversal.com",
+      "publishedAt": "2026-12-15T17:13:00Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Lloyd Kelly can leave Juventus in January, England return on the cards",
+      "description": "Serie A side Juventus have seen Lloyd Kelly fall short of game time this season, especially since Jhon Lucumi arrived from Bologna in the summer. This can lead to the Englishman’s possible exit next...",
+      "url": "https://www.getfootballnewsitaly.com/2026/lloyd-kelly-can-leave-juventus-in-january-england-return-on-the-cards/",
+      "source": "Getfootballnewsitaly.com",
+      "publishedAt": "2026-12-15T17:07:00Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Revealed: Man United's critical transfer summit as key figures get creative with tight budget, why Ayden Heaven is staying put (for now) and the truth about nightclub video - MAN UNITED CONFIDENTIAL",
+      "description": "United are said to be in the market for three players - a centre back, striker and left back - but may have to consider creative options due to a restricted budget.",
+      "url": "https://www.dailymail.com/sport/football/article-16370649/Manchester-United-transfers-Heaven-stadium.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-15T17:00:46Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Arteta is prepared to hold direct talks with his La Liga target",
+      "description": "Alex Baena has been on Arsenal’s radar for some time and has reportedly remained one of their most important transfer targets since last summer. The Gunners admire the Spanish attacker and believe he could become a valuable addition to their squad as they loo…",
+      "url": "https://www.justarsenal.com/arteta-is-prepared-to-hold-direct-talks-with-his-la-liga-target/427806",
+      "source": "Just Arsenal News",
+      "publishedAt": "2026-12-15T16:00:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Diego Simeone demands Atletico Madrid self-criticism ahead of Copa del Rey opener and brushes off contract renewal talk",
+      "description": "Diego Simeone has called for his Atletico Madrid side to embrace a period of intense self-reflection following a string of disappointing results in La Liga. As the Colchoneros prepare for their Copa del Rey debut, the Argentine manager has also moved to silen…",
+      "url": "https://www.goal.com/en-us/news/diego-simeone-atletico-madrid-copa-del-rey-contract-renewal/bltee4f349c58d5ad09",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-15T14:27:34Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Real Madrid superstar chasing an elusive milestone this season",
+      "description": "Real Madrid superstar Kylian Mbappe has been undisputedly one of the best-performing attackers in Europe this season, most recently peaking in the game against Arsenal in the Champions League, leaving...",
+      "url": "https://madriduniversal.com/real-madrid-superstar-chasing-an-elusive-milestone-this-season/",
+      "source": "Madriduniversal.com",
+      "publishedAt": "2026-12-15T14:19:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "'There are clubs waiting for him' – Jorge Mendes drops Alejandro Balde transfer bombshell as Barcelona star seeks regular minutes",
+      "description": "Jorge Mendes has sparked fresh speculation regarding Alejandro Balde’s future at Barcelona, confirming that several top European sides are monitoring the defender's situation. With the January transfer window fast approaching, the super-agent suggested that t…",
+      "url": "https://www.goal.com/en-us/news/jorge-mendes-alejandro-balde-transfer-barcelona/blt657e51db1e4fe839",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-15T12:51:55Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Where to watch Real Zaragoza vs. Barcelona live stream, TV channel, start time for Copa del Rey match",
+      "description": "Real Zaragoza vs. Barcelona start time: Here’s how to watch the Copa del Rey match on TV and live stream. The Sporting News takes you through all the information you need to follow the game.",
+      "url": "https://www.sportingnews.com/us/soccer/news/watch-real-zaragoza-barcelona-live-stream-channel-time-copa-del-rey/6888cb7c73c62060a130725e",
+      "source": "Sporting News",
+      "publishedAt": "2026-12-15T11:20:37Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Bernal, Farinas start in a 4-2-3-1: How Barcelona can line up against Real Zaragoza",
+      "description": "Barcelona begin their journey in the Copa del Rey later tonight when they take on Real Zaragoza away at the Ibercaja Stadium in the Round of 32.Entering the competition at this juncture, the Blaugrana...",
+      "url": "https://barcauniversal.com/bernal-farinas-start-in-a-4-2-3-1-how-barcelona-can-line-up-against-real-zaragoza/",
+      "source": "Barcauniversal.com",
+      "publishedAt": "2026-12-15T10:20:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Roma coach Gasperini gets two-game ban after red card vs. Lazio",
+      "description": "Roma coach Gian Piero Gasperini has been handed a two-game ban after receiving a red card during Sunday's derby against Lazio, and will miss upcoming Serie A",
+      "url": "https://football-italia.net/official-gasperini-2-game-ban-red-card-v-lazio/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-15T12:25:45Z",
       "league": "Serie A"
     },
     {
-      "title": "Kompany challenges Bayern Munich to overcome difficult period",
-      "description": "Kompany and Co. will have to work hard to get themselves out of the hole they are in.",
-      "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/294231/vincent-kompany-admits-bayern-munich-could-not-impose-themselves-against-tsg-hoffenheim-bundesliga",
-      "source": "Bavarian Football Works",
-      "publishedAt": "2026-12-14T18:30:00Z",
+      "title": "Two main Serie A candidates emerge for Chiesa’s January move from Liverpool",
+      "description": "Federico Chiesa is struggling for playing time at Liverpool, and two Serie A clubs have emerged as potential destinations in recent weeks.",
+      "url": "https://football-italia.net/two-main-serie-a-candidates-chiesa-january/",
+      "source": "Football Italia",
+      "publishedAt": "2026-12-15T12:04:08Z",
+      "league": "Serie A"
+    },
+    {
+      "title": "Borussia Dortmund eye Kaio Jorge as potential Serhou Guirassy replacement",
+      "description": "Borussia Dortmund wish to extend the contract of Serhou Guirassy beyond 2028, but the Bundesliga leaders must prepare for all possibilities. In the event that they can’t reach an agreement with the ...",
+      "url": "https://www.getfootballnewsgermany.com/2026/borussia-dortmund-eye-kaio-jorge-as-potential-serhou-guirassy-replacement/",
+      "source": "Getfootballnewsgermany.com",
+      "publishedAt": "2026-12-15T18:05:00Z",
       "league": "Bundesliga"
     },
     {
-      "title": "Bayern Munich's decline has been shocking. Injuries alone don't explain it",
-      "description": "Bayern Munich has won two of seven recent matches and fallen to fourth in the Bundesliga. Bayern lost 5-3 at home to Slavia Prague, then suffered a 3-1 defeat at Hoffenheim. Defensive errors and penalties contributed to Bayern conceding goals during its recen…",
-      "url": "https://m.economictimes.com/news/sports/football/bayern-munichs-decline-has-been-shocking-injuries-alone-dont-explain-it/articleshow/136738302.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-14T18:26:36Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Dortmund and Arsenal vying for AC Milan prodigy Yanis Messaoudi",
-      "description": "AC Milan prodigy Yanis Messaoudi could be the next Italian talent to join current Bundesliga leaders Borussia Dortmund.According to Financial Times sources, Dortmund in particular has inquired about t...",
-      "url": "https://bulinews.com/dortmund-and-arsenal-vying-for-milan-prodigy-yanis-messaoudi",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-14T16:55:00Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Dortmund see off Augsburg, Hoffe add to Bayern's misery, Elvs win clash of newcomers – Five things we learned from Bundesliga matchday 13",
-      "description": "FC Bayern lost for the first time in Bundesliga as they dropped to fourth place with Borussia Dortmund extending their lead at the top to two points.Taste of their medicine for Augsburg at DortmundAug...",
-      "url": "https://bulinews.com/dortmund-see-off-augsburg-hoffe-add-bayern-misery-elvs-win-clash-newcomers-five-things-learned-bundesliga-matchday-13",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-14T16:53:00Z",
-      "league": "Bundesliga"
-    },
-    {
-      "title": "Rennes hires former Morocco coach Walid Regragui and brings back its former president",
-      "description": "RENNES, France (AP) — French club Rennes has put former Morocco coach Walid Regragui in charge of the team and announced a host of backroom changes after failing to meet expectations so far this season.Regragui, who led Morocco to the 2022 World Cup semifinal…",
-      "url": "https://sports.yahoo.com/soccer/articles/rennes-hires-former-morocco-coach-170752497.html",
+      "title": "Manchester United remain interested in move for Bundesliga forward",
+      "description": "Man Utd Transfer News: Serhou Guirassy Interest Could Trigger Kaio Jorge DominoManchester United’s search for a striker may yet have consequences far beyond Old Trafford, with fresh developments poi...",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_554e44a3-cd90-4f6d-9506-27f80f57e4ff",
       "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-14T17:07:52Z",
+      "publishedAt": "2026-12-15T16:50:00Z",
+      "league": "Bundesliga"
+    },
+    {
+      "title": "Paris Saint-Germain v Mamelodi Sundowns: Preview, expected line-ups and where to watch as European champions chase world title",
+      "description": "Paris Saint-Germain go in search of back-to-back Intercontinental Cup crowns when they face Mamelodi Sundowns in Doha. Get all the details here...",
+      "url": "https://www.101greatgoals.com/match-previews/paris-saint-germain-mamelodi-sundowns-preview-expected-line-ups-stream-where-to-watch/",
+      "source": "101 Great Goals",
+      "publishedAt": "2026-12-15T12:30:54Z",
       "league": "Ligue 1"
     },
     {
-      "title": "Ex-Morocco coach Regragui takes over at French club Rennes",
-      "description": "Walid Regragui, who led Morocco to the semi-finals of the World Cup in 2022, was named the coach of Ligue 1 club Rennes on Monday. Regragui, 51, will succeed Franck Haise, who was dismissed in late November.\n\nRead More: https://punchng.com/ex-morocco-coach-re…",
-      "url": "https://punchng.com/ex-morocco-coach-regragui-takes-over-at-french-club-rennes/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-14T11:40:21Z",
+      "title": "'We want to leave our mark on Paris Saint-Germain's history!' - Warren Zaire-Emery eyes FIFA Intercontinental Cup glory against Mamelodi Sundowns",
+      "description": "Warren Zaire-Emery is determined to help Paris Saint-Germain retain their FIFA Intercontinental Cup crown when they face Mamelodi Sundowns in Doha on Wednesday. Having already claimed back-to-back Champions League titles and four Ligue 1 crowns, the 20-year-o…",
+      "url": "https://www.goal.com/en-us/news/warren-zaire-emery-eyes-fifa-intercontinental-cup-glory-psg/blt9e171fcd4fa69412",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-15T07:34:08Z",
       "league": "Ligue 1"
     },
     {
-      "title": "Former Morocco coach Regragui appointed Rennes boss",
-      "description": "PARIS, Dec 14 : Former Morocco coach Walid Regragui has been appointed manager of Ligue 1 side Rennes, replacing Franck Haise, the club announced on Monday.• Regragui lands his first job since his successful spell as coach of the Morocco national team, which …",
-      "url": "https://www.channelnewsasia.com/sport/former-morocco-coach-regragui-appointed-rennes-boss-6715021",
+      "title": "Luis Enrique relishes unfamiliar challenge as PSG face Sundowns",
+      "description": "AL-RAYYAN, Qatar, Dec 15 : Paris St Germain coach Luis Enrique is looking forward to the novelty of facing African champions Mamelodi Sundowns in the FIFA Intercontinental Cup final in Al-Rayyan on Wednesday, but has warned his players not to take their oppon…",
+      "url": "https://www.channelnewsasia.com/sport/luis-enrique-relishes-unfamiliar-challenge-psg-face-sundowns-6718531",
       "source": "CNA",
-      "publishedAt": "2026-12-14T11:16:36Z",
-      "league": "Ligue 1"
-    },
-    {
-      "title": "Manchester United open to Joshua Zirkzee loan as Napoli hold talks",
-      "description": "As Serie A side Napoli go through a chaotic period, the need for a striker is clearly being felt by Max Allegri’s side. Manchester United’s Joshua Zirkzee has emerged as a key target and important...",
-      "url": "https://www.getfootballnewsitaly.com/2026/manchester-united-open-to-joshua-zirkzee-loan-as-napoli-hold-talks/",
-      "source": "Getfootballnewsitaly.com",
-      "publishedAt": "2026-12-14T17:28:00Z",
+      "publishedAt": "2026-12-15T18:30:07Z",
       "league": "Champions League"
     },
     {
-      "title": "Matthäus claims Bayern's woes \"mirrors\" Germany's display at the World Cup\"",
-      "description": "Lothar Matthäus has compared Bayern Munich's current struggles to the German national team's at the 2026 World Cup.\"The situation mirrors the German national team at the World Cup,\" the former Bayern...",
-      "url": "https://bulinews.com/matthaus-claims-bayern-woes-mirrors-germany-display-the-world-cup",
-      "source": "Bulinews.com",
-      "publishedAt": "2026-12-14T17:24:00Z",
+      "title": "Andoni Iraola addresses Liverpool's January transfer approach and plans for rising stars",
+      "description": "Liverpool boss Andoni Iraola has addressed the club's approach towards the upcoming January transfer window as he discussed the progress of young forwards Jayden Danns and Will Wright",
+      "url": "https://www.alloutsoccer.com/news/liverpool-andoni-iraola-january-transfers-2135823",
+      "source": "Alloutsoccer.com",
+      "publishedAt": "2026-12-15T16:51:01Z",
       "league": "Champions League"
     },
     {
-      "title": "Man City lawyer 'confident' as appeal starts against guilty verdict",
-      "description": "Manchester City lawyer David Pannick said Monday he was \"confident\" at the start of the club's appeal against the verdict that it had committed multiple breaches of Premier League financial rules.Pannick said \"I'm always confident\", as he and other legal repr…",
-      "url": "https://sports.yahoo.com/sports-business/articles/man-city-lawyer-confident-appeal-171014565.html",
+      "title": "Giovanni van Bronckhorst quits as Feyenoord coach after long winless run",
+      "description": "ROTTERDAM, Netherlands (AP) — Giovanni van Bronckhorst has stepped down as Feyenoord coach “in the best interests” of the club after going 11 games without a win across all competitions.The 51-year-old Van Bronckhorst, who took over last year for his second s…",
+      "url": "https://sports.yahoo.com/soccer/articles/giovanni-van-bronckhorst-quits-feyenoord-120343454.html",
       "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-14T17:10:14Z",
-      "league": "Champions League"
+      "publishedAt": "2026-12-15T12:03:43Z",
+      "league": "Eredivisie"
     },
     {
-      "title": "Antonio Nusa features high on PSG’s January wishlist; Arsenal and Chelsea also in for RB Leipzig forward",
-      "description": "Antonio Nusa (21) features very highly on Paris Saint-Germain’s winter wishlist, as per a report from L’Équipe. However, the reigning European champions face stiff competition for the Norwegian��...",
-      "url": "https://www.getfootballnewsfrance.com/2026/antonio-nusa-features-high-on-psgs-january-wishlist-arsenal-and-chelsea-also-in-for-rb-leipzig-forward/",
-      "source": "Get French Football News",
-      "publishedAt": "2026-12-14T17:07:00Z",
-      "league": "Champions League"
+      "title": "Van Bronckhorst steps down as Feyenoord manager after historic winless run",
+      "description": "Dec 15 : Giovanni Van Bronckhorst has resigned as Feyenoord manager, the Dutch club said in a statement on Tuesday.The former European champions are winless in 11 matches in all competitions and lost 6-5 to Groningen on Sunday. The longest winless run in Feye…",
+      "url": "https://www.channelnewsasia.com/sport/van-bronckhorst-steps-down-feyenoord-manager-after-historic-winless-run-6717621",
+      "source": "CNA",
+      "publishedAt": "2026-12-15T11:19:50Z",
+      "league": "Eredivisie"
+    },
+    {
+      "title": "PSV set to raise offer for Kevin De Bruyne but Napoli want more",
+      "description": "As reported by TUTTOmercatoWEB, PSV are willing to offer Napoli €3 million plus €2 million in add-ons, though Napoli may push for more.The proposed add-ons will be predicated on the Rood-witten wi...",
+      "url": "https://www.getfootballnewsitaly.com/2026/psv-set-to-raise-offer-for-kevin-de-bruyne-but-napoli-want-more/",
+      "source": "Getfootballnewsitaly.com",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "league": "Eredivisie"
     },
     {
       "title": "Americans Abroad: Ricardo Pepi bags a hat trick, Christian Pulisic and Folarin Balogun shine as Chris Richards sinks Mauricio Pochettino's Man United",
@@ -223,63 +183,7 @@
       "source": "Goal.com",
       "publishedAt": "2026-12-14T02:39:10Z",
       "league": "Eredivisie"
-    },
-    {
-      "title": "El Paso's Ricardo Pepi records hat trick for European team",
-      "description": "El Paso's Ricardo Pepi records three goals in one match.",
-      "url": "https://www.elpasotimes.com/story/sports/soccer/2026/12/13/ricardo-pepi-el-paso-hat-trick-goals-psv-eindhoven-bicycle-kick-highlight/93222449007/",
-      "source": "El Paso Times",
-      "publishedAt": "2026-12-13T23:03:03Z",
-      "league": "Eredivisie"
-    },
-    {
-      "title": "Ricardo Pepi nets hat trick in PSV romp",
-      "description": "Ricardo Pepi is picking up steam as 2026 comes to a close. Pepi continued a productive week for PSV by registering a hat trick in a 4- Eredivisie win over Telstar on Sunday. The U.S. Men’s National Team striker took his goal tally up to eight this season in a…",
-      "url": "https://sbisoccer.com/2026/12/ricardo-pepi-nets-hat-trick-in-psv-romp",
-      "source": "Sbisoccer.com",
-      "publishedAt": "2026-12-13T14:42:22Z",
-      "league": "Eredivisie"
-    },
-    {
-      "title": "New England Revolution one win away from first MLS Cup championship",
-      "description": "The Revolution are one of just three original MLS teams that have never won a championship.",
-      "url": "https://sports.yahoo.com/soccer/articles/england-revolution-one-win-away-132055772.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-14T13:20:55Z",
-      "league": "MLS"
-    },
-    {
-      "title": "MLS Cup final storylines: Vancouver Whitecaps, New England Revolution aim to end championship heartbreak",
-      "description": "The Whitecaps seek redemption after last year's defeat, while the Revolution hope their sixth MLS Cup final appearance will be the charm",
-      "url": "https://www.cbssports.com/soccer/news/mls-cup-final-storylines-vancouver-whitecaps-new-england-revolution-aim-to-end-championship-heartbreak/",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-14T03:45:47Z",
-      "league": "MLS"
-    },
-    {
-      "title": "Former USMNT captain Tim Ream announces retirement from soccer",
-      "description": "Ream, who retired from international duty in September, steps away after the end of Charlotte FC's season.",
-      "url": "https://sports.yahoo.com/soccer/article/former-usmnt-captain-tim-ream-announces-retirement-from-soccer-235144587.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-13T23:51:44Z",
-      "league": "MLS"
-    },
-    {
-      "title": "USA's Youngsters Wrap Up 2026 In Style: 4 Takeways From Win Over Jamaica",
-      "description": "Cavan Sullivan and Julian Hall close out the year for the USA on a high and promising note.",
-      "url": "https://www.foxsports.com/stories/soccer/usmnt-jamaica-friendly-score-cavan-sullivan-julian-hall-4-takeawys",
-      "source": "Fox Sports",
-      "publishedAt": "2026-12-13T23:37:34Z",
-      "league": "MLS"
-    },
-    {
-      "title": "Cavan Sullivan’s emergence continues in USMNT’s rout of Jamaica as interim coach helps candidacy",
-      "description": "For a team without a permanent head coach, it’s hard to imagine a better last few months of 2026 for the U.S. national soccer team.",
-      "url": "https://nypost.com/2026/12/13/sports/cavan-sullivans-emergence-continues-in-usmnts-rout-of-jamaica-as-interim-coach-helps-candidacy/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-13T23:16:08Z",
-      "league": "MLS"
     }
   ],
-  "generatedAt": "2026-12-15T18:31:21.175Z"
+  "generatedAt": "2026-12-16T18:31:38.317Z"
 }
