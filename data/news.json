@@ -1,84 +1,108 @@
 {
   "articles": [
     {
-      "title": "Everton 0-2 Sunderland: What Moyes said",
-      "description": "Everton boss David Moyes, speaking to Sky Sports: \"Disappointed with the result obviously and for the majority of the game the performance. \"The players' mentality and attitude to the way they had played and the level they had played at.",
-      "url": "https://www.bbc.com/sport/football/articles/cwe88xjng1x5o",
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+      "description": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-26T23:25:44Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games",
+      "description": "Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.",
+      "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-26T23:19:30Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Maresca delighted with back-to-back wins",
+      "description": "Enzo Maresca says it was hugely important to string back-to-back Premier League wins together following our 2-1 win at Newcastle.The Blues beat Hull City by the same scoreline just before Christmas  ...",
+      "url": "https://www.mancity.com/news/mens/newcastle-1-2-man-city-enzo-maresca-reaction-63933922",
+      "source": "Manchester City FC",
+      "publishedAt": "2026-12-26T23:19:00Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Donnarumma to be ‘rested’ after latest howler in Man City win",
+      "description": "Manager Enzo Maresca suggested the goalkeeper may need a rest as his side cannot afford to keep conceding soft goals.",
+      "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/27/donnarumma-to-be-rested-after-latest-howler-in-man-city-win",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-26T23:18:44Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "Maresca says he could drop Donnarumma after Newcastle error",
+      "description": "Manchester City manager Enzo Maresca has backtracked on his previous stance on goalkeeper Gianluigi Donnarumma following Saturday’s 2-1 victory over Newcastle United.Donnarumma made another costly m...",
+      "url": "https://footballtoday.com/2026/12/26/maresca-says-he-could-drop-donnarumma-after-newcastle-error/",
+      "source": "Footballtoday.com",
+      "publishedAt": "2026-12-26T23:12:00Z",
+      "league": "Premier League"
+    },
+    {
+      "title": "'You have to think to change something' - Maresca on Donnarumma error",
+      "description": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
       "source": "BBC News",
-      "publishedAt": "2026-12-26T18:29:21Z",
+      "publishedAt": "2026-12-26T23:02:03Z",
       "league": "Premier League"
     },
     {
-      "title": "Le Bris praises resolute Sunderland – but confirms another injury blow after beating Everton",
-      "description": "Sunderland boss Régis Le Bris has confirmed Thomas Meunier is facing a spell on the sidelines after suffering a muscle injury.The experienced defender has added to Sunderland’s lengthy injury list,...",
-      "url": "https://hayters.com/le-bris-praises-resolute-sunderland-but-confirms-another-injury-blow-after-beating-everton/",
-      "source": "Hayters.com",
-      "publishedAt": "2026-12-26T18:26:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Fulham 0-4 Brighton: What Arbeloa said",
-      "description": "Fulham manager Alvaro Arbeloa speaking to BBC MOTD: \"Tough to take - the way we have lost today. We can win, draw or lose matches but we cannot accept that performance.",
-      "url": "https://www.bbc.com/sport/football/articles/crz66lv8y228o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T18:24:30Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Togetherness is in our city - Swansea's Alexandersson",
-      "description": "Freyr Alexandersson salutes Swansea City's players – and their travelling fans – after his side twice come from behind to claim a point at Wolves.",
-      "url": "https://www.bbc.com/sport/football/articles/c54gg3jpzdpgo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T18:23:57Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-      "description": "James Maddison scored Spurs' winner against Bournemouth on Boxing Day; striker Dominic Solanke hit post late on but was praised by boss Roberto De Zerbi in comparison to dropped Omar Marmoush; De Zerbi said final-third issues are restricting Spurs' aspirations",
-      "url": "https://www.skysports.com/football/news/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-26T18:23:00Z",
-      "league": "Premier League"
-    },
-    {
-      "title": "Hull vs Liverpool live: Alexander Isak accused of ‘miss of the season’",
-      "description": "Watch Alexander Isak's early chance as a former England international voiced his astonishment at the Liverpool striker's miss.",
-      "url": "https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-alexander-isak-miss-goal-city/",
+      "title": "Liverpool boss Iraola reveals official was ‘sorry’ after Hull goal controversy",
+      "description": "Watch highlights of Hull vs Liverpool as Andoni Iraola criticises referee Darren England over City's equaliser and 'mistakes'.",
+      "url": "https://www.101greatgoals.com/football/premier-league/liverpool-iraola-hull-goal/",
       "source": "101 Great Goals",
-      "publishedAt": "2026-12-26T18:10:06Z",
+      "publishedAt": "2026-12-26T22:59:36Z",
       "league": "Premier League"
     },
     {
-      "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
-      "description": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T18:08:37Z",
+      "title": "Iraola fumes over Gomez’s row after Liverpool draw",
+      "description": "The Reds boss said the officials would find a way to 'justify their decisions' after Liverpool's controversial draw at Hull.",
+      "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/27/iraola-fumes-over-gomez-s-row-after-liverpool-draw",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-26T22:57:24Z",
       "league": "Premier League"
     },
     {
-      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-      "description": "Alvaro Arbeloa on Fulham's 4-0 thrashing by Brighton, with fans calling for him to be sacked: \"When a team performs like that I have to take responsibility. Even when we lost games, we have always performed and competed but we haven't done that today\"",
-      "url": "https://www.skysports.com/football/news/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-26T18:07:00Z",
+      "title": "Andoni Iraola fumes as Liverpool draw with Hull City after man-down goal conceded while Joe Gomez on sideline",
+      "description": "Liverpool played to a highly controversial draw with Hull City, as the Tigers' equalizer left Reds' manager Antoni Iraola furious with the refereeing of Darren England.",
+      "url": "https://www.sportingnews.com/us/soccer/liverpool/news/andoni-iraola-fumes-liverpool-draw-hull-city-man-down-gomez/612d0ae5150db0b43bc8b465",
+      "source": "Sporting News",
+      "publishedAt": "2026-12-26T22:43:56Z",
       "league": "Premier League"
     },
     {
-      "title": "Consistency key as Wrexham spoil Stoke's party",
-      "description": "Phil Parkinson says Wrexham's consistency has been key to their improved run of form after they ended Stoke City's five-game home winning run.",
-      "url": "https://www.bbc.com/sport/football/articles/cmz77q5ng99po",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T18:01:40Z",
+      "title": "Arteta on red alert ahead of trip to 'dangerous' Palace",
+      "description": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
+      "url": "https://www.rte.ie/sport/soccer/2026/1226/1604086-arteta-on-red-alert-ahead-of-trip-to-dangerous-palace/",
+      "source": "RTE",
+      "publishedAt": "2026-12-26T22:41:38Z",
       "league": "Premier League"
     },
     {
-      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
-      "description": "Sky Sports football writers analyse all the Boxing Day action as Johan Manzambi steals the show yet again for Aston Villa; Liverpool are left to rue missed chances in Hull draw; Fulham's self-destruction drags them deeper into relegation fight",
-      "url": "https://www.skysports.com/football/news/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-      "source": "Sky Sports",
-      "publishedAt": "2026-12-26T18:00:00Z",
-      "league": "Premier League"
+      "title": "Bayern Munich make enquiries over Manchester United forward Marcus Rashford",
+      "description": "Bayern Munich are weighing up a move for Manchester United forward Marcus Rashford ahead of the winter transfer window.According to The Athletic, the Bundesliga champions have made preliminary enquiri...",
+      "url": "https://sportsview.co.uk/2026/12/bayern-munich-make-enquiries-over-manchester-united-forward-marcus-rashford",
+      "source": "Sportsview.co.uk",
+      "publishedAt": "2026-12-26T20:43:00Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "When will Cavan Sullivan join Man City? Report claims Barcelona monitoring as Premier League club considers loan",
+      "description": "As the most promising young USMNT prospect in decades, Cavan Sullivan's proposed future transfer to Manchester City still faces questions to be answered over the next year.",
+      "url": "https://www.sportingnews.com/us/soccer/manchester-city/news/when-cavan-sullivan-join-man-city-report-barcelona-loan/3684c59c3be700b75ccd18d8",
+      "source": "Sporting News",
+      "publishedAt": "2026-12-26T19:33:11Z",
+      "league": "La Liga"
+    },
+    {
+      "title": "Bayern Munich eye shock move for Manchester United star! - German giants make initial enquiries over Marcus Rashford ahead of January transfer window",
+      "description": "Bayern Munich are exploring the possibility of a stunning January move for Manchester United forward Marcus Rashford as they look to solve a growing injury crisis in attack. The Bundesliga giants have reached out with initial enquiries for the England interna…",
+      "url": "https://www.goal.com/en-us/news/bayern-munich-manchester-united-star-german-marcus-rashford-january-transfer-window/bltb5bdee5f2e3ee8c0",
+      "source": "Goal.com",
+      "publishedAt": "2026-12-26T19:27:55Z",
+      "league": "La Liga"
     },
     {
       "title": "Asencio talks Mourinho, Vinicius, Endrick, injury, La Liga title race: ‘There’s a long way to go’",
@@ -86,14 +110,6 @@
       "url": "https://madriduniversal.com/asencio-talks-mourinho-vinicius-endrick-injury-la-liga-title-race-theres-a-long-way-to-go/",
       "source": "Madriduniversal.com",
       "publishedAt": "2026-12-26T17:33:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Arsenal considering move for in-form La Liga striker",
-      "description": "Arsenal Monitoring Espanyol Forward Roberto Fernandez Ahead of January WindowArsenal are monitoring Espanyol forward Roberto Fernandez as Mikel Arteta considers strengthening his attacking options dur...",
-      "url": "https://eplindex.com/154407/arsenal-considering-move-for-in-form-la-liga-striker.html",
-      "source": "English Premier League Index - Opta Stats",
-      "publishedAt": "2026-12-26T16:50:00Z",
       "league": "La Liga"
     },
     {
@@ -105,28 +121,12 @@
       "league": "La Liga"
     },
     {
-      "title": "Liverpool star makes transfer request ahead of January window",
-      "description": "Harvey Elliott’s Valencia Exit Request Raises Liverpool Transfer QuestionsLiverpool are heading towards the January window with several moving parts to consider, and one of the more immediate issues...",
-      "url": "https://anfieldindex.com/104605/liverpool-star-makes-transfer-request-ahead-of-january-window.html",
-      "source": "Anfieldindex.com",
-      "publishedAt": "2026-12-26T10:50:00Z",
+      "title": "Inter Milan chief confirms Barcelona summer approach for Lautaro Martinez: ‘They were respectful’",
+      "description": "Speaking to Sky Sports (h/t Mundo Deportivo), Inter Milan president Giuseppe Marotta has confirmed that Barcelona made a serious approach for Lautaro Martinez in the summer.Marotta revealed that the C...",
+      "url": "https://barcauniversal.com/inter-milan-chief-confirms-barcelona-summer-approach-for-lautaro-martinez-they-were-respectful/",
+      "source": "Barcauniversal.com",
+      "publishedAt": "2026-12-26T13:26:00Z",
       "league": "La Liga"
-    },
-    {
-      "title": "️ Front pages: Vinicius on alert, Diomande-Mou pact and ambitious Barça",
-      "description": "The Christmas break has not slowed business behind the scenes. This Saturday, December 26, the papers hit the newsstands with Vinicius’ future up in the air, the inside story of Yan Diomande’s mov...",
-      "url": "https://onefootball.com/en/news/front-pages-vinicius-on-alert-diomande-mou-pact-and-ambitious-barca-44024582",
-      "source": "Onefootball.com",
-      "publishedAt": "2026-12-26T07:08:00Z",
-      "league": "La Liga"
-    },
-    {
-      "title": "Serie A’s top assist providers of 2026: Inter star out in front",
-      "description": "Federico Dimarco has been Serie A's most creative player of 2026, providing more assists than anyone else in the league over the calendar year.",
-      "url": "https://football-italia.net/serie-as-top-assist-providers-of-2026/",
-      "source": "Football Italia",
-      "publishedAt": "2026-12-26T18:00:00Z",
-      "league": "Serie A"
     },
     {
       "title": "Former Juventus star Leonardo Bonucci reportedly turns down Lecce head coach job to stay on as Roberto Mancini's Italy assistant",
@@ -145,21 +145,21 @@
       "league": "Serie A"
     },
     {
-      "title": "Newcastle & Bundesliga Duo Enquire About Lazio Breakout Star",
-      "description": "Following his exploits in recent months, Lazio midfielder Reda Belahyane has reportedly attracted interest from Newcastle United and other European clubs.How Reda Belahyane Became a Lazio ProtagonistT...",
-      "url": "https://thelaziali.com/2026/12/26/newcastle-bundesliga-lazio-reda-belahyane/",
-      "source": "Thelaziali.com",
-      "publishedAt": "2026-12-26T14:21:00Z",
+      "title": "Bayern Munich add Marcus Rashford to list of January targets - as former Bournemouth defender added to Man United's shortlist",
+      "description": "SIMON JONES: Bayern Munich have added Man United forward Marcus Rashford to their list of January transfer targets. The Bundesliga club have made initial enquiries with United.",
+      "url": "https://www.dailymail.com/sport/football/article-16395303/bayern-munich-marcus-rashford-january-target.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-26T20:42:13Z",
       "league": "Bundesliga"
     },
     {
-      "title": "Why Folarin Balogun makes a ton of sense for Mauricio Pochettino, Man United as transfer links, rumors swirl",
-      "description": "With Mauricio Pochettino set to enter his first transfer window as Manchester United boss this winter, there has been plenty of speculation about what direction he could push the club to improve the squad for their relegation battle ahead.",
-      "url": "https://www.sportingnews.com/us/soccer/manchester-united/news/folarin-balogun-sense-pochettino-man-united-transfer-rumors/52a38d64b3b86465740973f9",
-      "source": "Sporting News",
-      "publishedAt": "2026-12-26T16:32:21Z",
+      "title": "Man United eye Monaco striker Folarin Balogun for Pochettino reunion",
+      "description": "Manchester United are reportedly interested in Monaco striker Folarin Balogun, who played under Mauricio Pochettino with the US national team.\n\nRead More: https://punchng.com/man-united-eye-monaco-striker-folarin-balogun-for-pochettino-reunion/",
+      "url": "https://punchng.com/man-united-eye-monaco-striker-folarin-balogun-for-pochettino-reunion/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-26T09:07:50Z",
       "league": "Ligue 1"
     }
   ],
-  "generatedAt": "2026-12-27T18:31:30.958Z"
+  "generatedAt": "2026-12-27T23:30:59.899Z"
 }
